@@ -20,8 +20,9 @@ document.addEventListener('DOMContentLoaded', function() {
     initializeScrollProgress();
     initializeRevealOnScroll();
     initializeProjectFilters();
-    initializeCardTilt();
+    initializeWorkRails();
     initializeCustomCursor();
+    initializePortraitSpark();
     initializeNavbarScrollState();
     initializeFooterYear();
 });
@@ -65,10 +66,14 @@ function initializeSmoothScrolling() {
             if (!targetElement) return;
 
             e.preventDefault();
-            targetElement.scrollIntoView({
-                behavior: 'smooth',
-                block: 'start'
-            });
+            if (window.__lenis) {
+                window.__lenis.scrollTo(targetElement, { offset: -80 });
+            } else {
+                targetElement.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            }
 
             const navCollapse = document.querySelector('.navbar-collapse');
             if (navCollapse && navCollapse.classList.contains('show') && window.bootstrap) {
@@ -203,7 +208,7 @@ function initializeScrollProgress() {
 }
 
 function initializeRevealOnScroll() {
-    const items = document.querySelectorAll('.reveal');
+    const items = document.querySelectorAll('.reveal:not(.project-card):not(.hero-name):not(.section-heading)');
     if (!items.length) return;
 
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
@@ -241,6 +246,66 @@ function initializeProjectFilters() {
     });
 }
 
+function initializeWorkRails() {
+    document.querySelectorAll('.work-rail').forEach((rail) => {
+        let dragging = false;
+        let moved = false;
+        let startX = 0;
+        let startScroll = 0;
+
+        rail.addEventListener('pointerdown', (event) => {
+            if (event.pointerType === 'mouse' && event.button !== 0) return;
+            dragging = true;
+            moved = false;
+            startX = event.clientX;
+            startScroll = rail.scrollLeft;
+            rail.classList.add('is-dragging');
+        });
+
+        rail.addEventListener('pointermove', (event) => {
+            if (!dragging) return;
+            const delta = event.clientX - startX;
+            if (Math.abs(delta) > 6) moved = true;
+            rail.scrollLeft = startScroll - delta;
+        });
+
+        const stop = () => {
+            dragging = false;
+            rail.classList.remove('is-dragging');
+        };
+
+        window.addEventListener('pointerup', stop);
+        rail.addEventListener('pointercancel', stop);
+        rail.addEventListener('click', (event) => {
+            if (!moved) return;
+            event.preventDefault();
+            event.stopPropagation();
+            moved = false;
+        }, true);
+    });
+
+    document.querySelectorAll('.work-browse').forEach((button) => {
+        button.addEventListener('click', () => {
+            const rail = document.getElementById(button.dataset.rail);
+            if (!rail) return;
+            const card = rail.querySelector('.work-card');
+            const distance = card ? card.offsetWidth + 16 : 320;
+            const atEnd = rail.scrollLeft + rail.clientWidth >= rail.scrollWidth - 12;
+            rail.scrollBy({ left: atEnd ? -rail.scrollLeft : distance, behavior: 'smooth' });
+        });
+    });
+
+    document.querySelectorAll('.work-card').forEach((card) => {
+        card.setAttribute('tabindex', '0');
+        card.setAttribute('role', 'link');
+        card.addEventListener('keydown', (event) => {
+            if (event.key !== 'Enter' && event.key !== ' ') return;
+            event.preventDefault();
+            card.click();
+        });
+    });
+}
+
 function initializeCardTilt() {
     if (window.matchMedia('(pointer: coarse)').matches) return;
 
@@ -250,8 +315,8 @@ function initializeCardTilt() {
             const rect = card.getBoundingClientRect();
             const x = event.clientX - rect.left;
             const y = event.clientY - rect.top;
-            const rotateX = ((y / rect.height) - 0.5) * -8;
-            const rotateY = ((x / rect.width) - 0.5) * 8;
+            const rotateX = ((y / rect.height) - 0.5) * -3;
+            const rotateY = ((x / rect.width) - 0.5) * 3;
 
             card.style.setProperty('--mouse-x', `${x}px`);
             card.style.setProperty('--mouse-y', `${y}px`);
@@ -299,6 +364,25 @@ function initializeCustomCursor() {
 
     rafId = requestAnimationFrame(animate);
     window.addEventListener('beforeunload', () => cancelAnimationFrame(rafId));
+}
+
+function initializePortraitSpark() {
+    const portrait = document.querySelector('.hero-portrait');
+    if (!portrait) return;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+    portrait.addEventListener('pointermove', (event) => {
+        const rect = portrait.getBoundingClientRect();
+        const x = (event.clientX - rect.left) / rect.width - 0.5;
+        const y = (event.clientY - rect.top) / rect.height - 0.5;
+        portrait.style.setProperty('--px', x.toFixed(3));
+        portrait.style.setProperty('--py', y.toFixed(3));
+    });
+
+    portrait.addEventListener('pointerleave', () => {
+        portrait.style.setProperty('--px', '0');
+        portrait.style.setProperty('--py', '0');
+    });
 }
 
 function initializeNavbarScrollState() {
@@ -349,7 +433,14 @@ function showProjectDetail(projectId) {
     if (mainContent && projectDetail) {
         mainContent.classList.add('hidden');
         projectDetail.classList.add('active');
-        window.scrollTo(0, 0);
+        if (window.__lenis) {
+            window.__lenis.scrollTo(0, { immediate: true });
+        } else {
+            window.scrollTo(0, 0);
+        }
+        if (window.playSplitTitles) {
+            window.playSplitTitles(projectDetail);
+        }
     }
 }
 
@@ -367,8 +458,13 @@ function hideProjectDetail() {
     projectDetails.forEach(detail => {
         detail.classList.remove('active');
     });
-    
-    window.scrollTo(0, 0);
+
+    const projects = document.getElementById('projects');
+    if (window.__lenis && projects) {
+        window.__lenis.scrollTo(projects, { offset: -80 });
+    } else {
+        window.scrollTo(0, 0);
+    }
 }
 
 /**
@@ -509,8 +605,8 @@ function showNotification(message, type = 'info') {
     // Set colors based on type
     switch (type) {
         case 'success':
-            notification.style.background = 'linear-gradient(135deg, #00d4ff, #0084ff)';
-            notification.style.color = '#ffffff';
+            notification.style.background = '#EFA1C2';
+            notification.style.color = '#101321';
             break;
         case 'error':
             notification.style.background = 'linear-gradient(135deg, #ff4757, #ff3742)';
