@@ -1,0 +1,2379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Naya | Andi Aliyah Nur Inayah, Web Developer</title>
+    <meta name="description" content="Portfolio of Andi Aliyah Nur Inayah Pattoza (Naya), a Cum Laude Informatics Engineering graduate from ITS and web developer building accessible, AI-powered digital solutions.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+    <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+    <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+    <div class="bg-atmosphere" aria-hidden="true">
+        <span class="orb orb-1"></span>
+        <span class="orb orb-2"></span>
+        <span class="orb orb-3"></span>
+        <span class="grid-overlay"></span>
+        <span class="noise-overlay"></span>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand" href="#home">Naya<span>.</span><svg class="brand-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0 13.8 8.2 22 10 13.8 11.8 12 20 10.2 11.8 2 10 10.2 8.2Z"/></svg></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#achievements">Achievements</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="main-content">
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="container">
+                <div class="hero-grid">
+                    <p class="hero-kicker reveal">Informatics Engineering Graduate · ITS Class of 2026</p>
+                    <h1 class="hero-name reveal">
+                        <span class="hero-name-line">Andi Aliyah</span>
+                        <span class="hero-name-line accent">Nur Inayah Pattoza</span>
+                    </h1>
+                    <div class="hero-visual reveal delay-1">
+                        <div class="hero-portrait">
+                            <span class="glow-orb" aria-hidden="true"></span>
+                            <span class="glow-ring glow-ring-back" aria-hidden="true"></span>
+                            <span class="glow-ring glow-ring-front" aria-hidden="true"></span>
+                            <img src="Inayah-graduation.png?v=3" alt="Andi Aliyah Nur Inayah Pattoza at graduation">
+                            <span class="spark spark-butterfly" style="--x:2%; --y:14%; --s:46px; --d:18px; --delay:-1.2s; --tilt:-12deg" aria-hidden="true">
+                                <span class="spark-motion"><svg viewBox="0 0 64 52"><path d="M32 24C24 8 6 6 6 20c0 10 10 14 26 8" fill="#A99BD8"/><path d="M32 24c8-16 26-18 26-4 0 10-10 14-26 8" fill="#EFA1C2"/><path d="M32 26c-6 8-18 12-16 18 6-2 12-8 16-14" fill="#C4B6E8"/><path d="M32 26c6 8 18 12 16 18-6-2-12-8-16-14" fill="#F3C4D8"/><path d="M32 10v30" stroke="#F8F7FC" stroke-width="1.4" stroke-linecap="round"/><circle cx="32" cy="10" r="1.6" fill="#F8F7FC"/></svg></span>
+                            </span>
+                            <span class="spark spark-butterfly" style="--x:78%; --y:62%; --s:36px; --d:22px; --delay:-3.4s; --tilt:16deg" aria-hidden="true">
+                                <span class="spark-motion"><svg viewBox="0 0 64 52"><path d="M32 24C24 8 6 6 6 20c0 10 10 14 26 8" fill="#EFA1C2"/><path d="M32 24c8-16 26-18 26-4 0 10-10 14-26 8" fill="#A99BD8"/><path d="M32 26c-6 8-18 12-16 18 6-2 12-8 16-14" fill="#F3C4D8"/><path d="M32 26c6 8 18 12 16 18-6-2-12-8-16-14" fill="#C4B6E8"/><path d="M32 10v30" stroke="#F8F7FC" stroke-width="1.4" stroke-linecap="round"/><circle cx="32" cy="10" r="1.6" fill="#F8F7FC"/></svg></span>
+                            </span>
+                            <span class="spark spark-star" style="--x:18%; --y:6%; --s:16px; --d:10px; --delay:0s" aria-hidden="true"><span class="spark-motion"><svg viewBox="0 0 24 24"><path d="M12 1.2 14.1 8.4H21.6L15.6 12.8 17.8 20.2 12 15.8 6.2 20.2 8.4 12.8 2.4 8.4H9.9Z" fill="#EFA1C2"/></svg></span></span>
+                            <span class="spark spark-star" style="--x:72%; --y:8%; --s:12px; --d:16px; --delay:-1.6s" aria-hidden="true"><span class="spark-motion"><svg viewBox="0 0 24 24"><path d="M12 0 13.8 8.2 22 10 13.8 11.8 12 20 10.2 11.8 2 10 10.2 8.2Z" fill="#F8F7FC"/></svg></span></span>
+                            <span class="spark spark-star" style="--x:6%; --y:42%; --s:14px; --d:12px; --delay:-2.8s" aria-hidden="true"><span class="spark-motion"><svg viewBox="0 0 24 24"><path d="M12 0 13.8 8.2 22 10 13.8 11.8 12 20 10.2 11.8 2 10 10.2 8.2Z" fill="#A99BD8"/></svg></span></span>
+                            <span class="spark spark-star" style="--x:88%; --y:34%; --s:18px; --d:20px; --delay:-0.6s" aria-hidden="true"><span class="spark-motion"><svg viewBox="0 0 24 24"><path d="M12 1.2 14.1 8.4H21.6L15.6 12.8 17.8 20.2 12 15.8 6.2 20.2 8.4 12.8 2.4 8.4H9.9Z" fill="#A99BD8"/></svg></span></span>
+                            <span class="spark spark-star" style="--x:12%; --y:74%; --s:11px; --d:14px; --delay:-4s" aria-hidden="true"><span class="spark-motion"><svg viewBox="0 0 24 24"><path d="M12 0 13.8 8.2 22 10 13.8 11.8 12 20 10.2 11.8 2 10 10.2 8.2Z" fill="#EFA1C2"/></svg></span></span>
+                            <span class="spark spark-star" style="--x:84%; --y:78%; --s:13px; --d:11px; --delay:-2.1s" aria-hidden="true"><span class="spark-motion"><svg viewBox="0 0 24 24"><path d="M12 1.2 14.1 8.4H21.6L15.6 12.8 17.8 20.2 12 15.8 6.2 20.2 8.4 12.8 2.4 8.4H9.9Z" fill="#F8F7FC"/></svg></span></span>
+                        </div>
+                    </div>
+                    <div class="hero-body reveal">
+                        <p class="status-pill"><span class="status-dot" aria-hidden="true"></span>Open to opportunities</p>
+                        <p class="hero-role">I'm a <span class="highlight text-typing"></span></p>
+                        <p class="hero-lead">I build websites and digital products with a focus on accessibility and practical uses of AI, from research prototypes to client sites that are live today.</p>
+                        <div class="hero-actions">
+                            <a href="#projects" class="btn btn-primary-custom magnetic">Explore My Work</a>
+                            <a href="#contact" class="btn btn-ghost magnetic">Get in Touch</a>
+                        </div>
+                        <div class="social-links hero-social">
+                            <a href="https://www.facebook.com/profile.php?id=100008836154950&mibextid=ZbWKwL" aria-label="Facebook"><i class='bx bxl-facebook'></i></a>
+                            <a href="https://instagram.com/andialiyaah_?igshid=NGVhN2U2NjQ0Yg==" aria-label="Instagram"><i class='bx bxl-instagram'></i></a>
+                            <a href="https://wa.me/+6281341394715" aria-label="WhatsApp"><i class='bx bxl-whatsapp'></i></a>
+                            <a href="https://www.linkedin.com/in/andi-aliyah-nur-inayah-0b2992219/" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+                            <a href="https://github.com/Aliyah-Pattoza" aria-label="GitHub"><i class='bx bxl-github'></i></a>
+                        </div>
+                    </div>
+                    <div class="logo-band" aria-label="Selected projects">
+                        <p class="logo-band-label">Selected<br>Projects</p>
+                        <span class="logo-band-rule" aria-hidden="true"></span>
+                        <div class="logo-marquee">
+                            <div class="logo-track">
+                                <ul class="logo-band-list">
+                                    <li><a href="#" onclick="showProjectDetail('project10')" aria-label="SDY NET"><img src="img/logos/sdy.png" alt="SDY NET"></a></li>
+                                    <li><a href="#" onclick="showProjectDetail('project11')" aria-label="Klinik Pratama Farida Farma"><img src="img/logos/farida.png" alt="Klinik Pratama Farida Farma"></a></li>
+                                    <li><a href="#" onclick="showProjectDetail('project12')" aria-label="Klinik Utama Sasha"><img src="img/logos/sasha.png" alt="Klinik Utama Sasha"></a></li>
+                                    <li><a href="#" onclick="showProjectDetail('project13')" aria-label="RSUD Rumbia"><img src="img/logos/rumbia.png" alt="RSUD Rumbia"></a></li>
+                                    <li><a href="#" onclick="showProjectDetail('project14')" aria-label="Koperasi Lanto"><img src="img/logos/lanto.png" alt="Koperasi Lanto"></a></li>
+                                    <li><a href="#" onclick="showProjectDetail('project10')" aria-label="SDY NET"><img src="img/logos/sdy.png" alt=""></a></li>
+                                    <li><a href="#" onclick="showProjectDetail('project11')" aria-label="Klinik Pratama Farida Farma"><img src="img/logos/farida.png" alt=""></a></li>
+                                    <li><a href="#" onclick="showProjectDetail('project12')" aria-label="Klinik Utama Sasha"><img src="img/logos/sasha.png" alt=""></a></li>
+                                    <li><a href="#" onclick="showProjectDetail('project13')" aria-label="RSUD Rumbia"><img src="img/logos/rumbia.png" alt=""></a></li>
+                                    <li><a href="#" onclick="showProjectDetail('project14')" aria-label="Koperasi Lanto"><img src="img/logos/lanto.png" alt=""></a></li>
+                                </ul>
+                                <ul class="logo-band-list" aria-hidden="true">
+                                    <li><a href="#" tabindex="-1" onclick="showProjectDetail('project10')"><img src="img/logos/sdy.png" alt=""></a></li>
+                                    <li><a href="#" tabindex="-1" onclick="showProjectDetail('project11')"><img src="img/logos/farida.png" alt=""></a></li>
+                                    <li><a href="#" tabindex="-1" onclick="showProjectDetail('project12')"><img src="img/logos/sasha.png" alt=""></a></li>
+                                    <li><a href="#" tabindex="-1" onclick="showProjectDetail('project13')"><img src="img/logos/rumbia.png" alt=""></a></li>
+                                    <li><a href="#" tabindex="-1" onclick="showProjectDetail('project14')"><img src="img/logos/lanto.png" alt=""></a></li>
+                                    <li><a href="#" tabindex="-1" onclick="showProjectDetail('project10')"><img src="img/logos/sdy.png" alt=""></a></li>
+                                    <li><a href="#" tabindex="-1" onclick="showProjectDetail('project11')"><img src="img/logos/farida.png" alt=""></a></li>
+                                    <li><a href="#" tabindex="-1" onclick="showProjectDetail('project12')"><img src="img/logos/sasha.png" alt=""></a></li>
+                                    <li><a href="#" tabindex="-1" onclick="showProjectDetail('project13')"><img src="img/logos/rumbia.png" alt=""></a></li>
+                                    <li><a href="#" tabindex="-1" onclick="showProjectDetail('project14')"><img src="img/logos/lanto.png" alt=""></a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about-section" id="about">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <p class="section-eyebrow">About</p>
+                    <h2 class="section-title">Building technology that people can actually use</h2>
+                </div>
+                <div class="about-layout">
+                    <div class="about-story reveal">
+                        <p class="about-lead">I'm an Informatics Engineering graduate from Institut Teknologi Sepuluh Nopember (ITS), Class of 2026, originally from Makassar. I build websites and platforms for clients and institutions, and I also work on AI-assisted tools and accessible learning products.</p>
+                        <div class="about-stats">
+                            <div class="stat-item">
+                                <strong>15+</strong>
+                                <span>Featured Projects</span>
+                            </div>
+                            <div class="stat-item">
+                                <strong>Web + AI</strong>
+                                <span>Core Focus</span>
+                            </div>
+                            <div class="stat-item">
+                                <strong>Cum Laude</strong>
+                                <span>ITS Graduate, 2026</span>
+                            </div>
+                        </div>
+                        <a href="#projects" class="btn btn-primary-custom magnetic">See Selected Work</a>
+                    </div>
+                    <div class="about-traits reveal delay-1">
+                        <h3 class="skills-title">How I work</h3>
+                        <ul class="trait-list">
+                            <li class="trait"><span class="trait-icon"><i class='bx bx-search-alt'></i></span><div><strong>Analytical Thinker</strong><p>I start by understanding the problem, then write code that fits it.</p></div></li>
+                            <li class="trait"><span class="trait-icon"><i class='bx bx-bulb'></i></span><div><strong>Creative Problem Solver</strong><p>Whether it is an accessibility tool or a clinic website, I aim for something easy to use.</p></div></li>
+                            <li class="trait"><span class="trait-icon"><i class='bx bx-trending-up'></i></span><div><strong>Continuous Learner</strong><p>I pick up new frameworks quickly and apply them in real projects.</p></div></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="page-section skills-section" id="skills">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="section-eyebrow">Technical Skills</p>
+                    <h2 class="section-title">Tools I build with</h2>
+                    <p class="section-lead">Web development is my main focus. Mobile and AI are secondary strengths.</p>
+                </div>
+                <div class="skill-groups">
+                    <article class="skill-group m-card">
+                        <h3><span class="group-icon"><i class='bx bx-desktop'></i></span>Frontend Development</h3>
+                        <ul class="chip-list"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>React</li><li>Vue.js</li><li>Tailwind CSS</li><li>Bootstrap</li></ul>
+                    </article>
+                    <article class="skill-group m-card">
+                        <h3><span class="group-icon"><i class='bx bx-server'></i></span>Backend Development</h3>
+                        <ul class="chip-list"><li>PHP</li><li>Laravel</li><li>Node.js</li><li>Python</li><li>Flask</li><li>FastAPI</li><li>Go</li></ul>
+                    </article>
+                    <article class="skill-group m-card">
+                        <h3><span class="group-icon"><i class='bx bx-mobile-alt'></i></span>Mobile Development</h3>
+                        <ul class="chip-list"><li>Flutter</li><li>Dart</li></ul>
+                    </article>
+                    <article class="skill-group m-card">
+                        <h3><span class="group-icon"><i class='bx bx-code-alt'></i></span>Programming Languages</h3>
+                        <ul class="chip-list"><li>Java</li><li>C</li><li>C++</li><li>Python</li><li>JavaScript</li><li>PHP</li><li>Go</li><li>Dart</li><li>SQL</li></ul>
+                    </article>
+                    <article class="skill-group m-card">
+                        <h3><span class="group-icon"><i class='bx bx-wrench'></i></span>Tools &amp; Technologies</h3>
+                        <ul class="chip-list"><li>Git</li><li>GitHub</li><li>Docker</li><li>Postman</li><li>Figma</li><li>VS Code</li><li>MySQL</li><li>GNS3</li><li>Ren'Py</li></ul>
+                    </article>
+                    <article class="skill-group m-card">
+                        <h3><span class="group-icon"><i class='bx bx-brain'></i></span>AI &amp; Research</h3>
+                        <ul class="chip-list"><li>Transformers</li><li>NLP</li><li>Semantic Analysis</li><li>Machine Learning</li></ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section class="page-section experience-section" id="experience">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="section-eyebrow">Experience</p>
+                    <h2 class="section-title">Work experience</h2>
+                </div>
+                <ol class="timeline">
+                    <li class="timeline-item m-card">
+                        <div class="timeline-head"><h3>IT Intern</h3><span class="timeline-meta">2025 · Surabaya, Indonesia</span></div>
+                        <p class="timeline-org">UBS Gold</p>
+                        <ul>
+                            <li>Developed the Secure Verification App in Flutter to support secure transaction approval.</li>
+                            <li>Implemented face recognition for user login and for approving or rejecting transactions.</li>
+                            <li>Integrated API services to fetch transaction requests and submit user decisions, using a dummy API during development.</li>
+                        </ul>
+                    </li>
+                    <li class="timeline-item m-card">
+                        <div class="timeline-head"><h3>Web Development</h3><span class="timeline-meta">Freelance</span></div>
+                        <p class="timeline-org">Freelance Projects</p>
+                        <ul>
+                            <li>Designed and built websites for clinics, hospitals, a cooperative, and a local internet provider.</li>
+                            <li>Handled the work end to end, from requirements and layout to implementation and deployment.</li>
+                        </ul>
+                    </li>
+                    <li class="timeline-item m-card">
+                        <div class="timeline-head"><h3>Teaching Assistant, Automata</h3><span class="timeline-meta">May – July 2025</span></div>
+                        <p class="timeline-org">Informatics Engineering, ITS</p>
+                        <ul>
+                            <li>Assisted in teaching Finite Automata, Kleene concepts, and Turing Machines.</li>
+                            <li>Supported learning activities and supervised examinations.</li>
+                            <li>Helped evaluate student assignments and examinations.</li>
+                        </ul>
+                    </li>
+                    <li class="timeline-item m-card">
+                        <div class="timeline-head"><h3>Expert Staff &amp; Finance Staff</h3><span class="timeline-meta">2023 – 2024</span></div>
+                        <p class="timeline-org">Schematics ITS</p>
+                        <ul>
+                            <li>Handled merchandise quality control and design.</li>
+                            <li>Supported fundraising activities.</li>
+                            <li>Managed online merchandise orders, processing more than 20 orders per month.</li>
+                        </ul>
+                    </li>
+                    <li class="timeline-item m-card">
+                        <div class="timeline-head"><h3>UTBK Mentor</h3><span class="timeline-meta">Nov 2022 – Apr 2023</span></div>
+                        <p class="timeline-org">Infomasukkuliah</p>
+                        <ul>
+                            <li>Guided about 30 students per week in UTBK preparation.</li>
+                        </ul>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+
+        <!-- Projects Section -->
+        <section class="projects-section" id="projects">
+            <div class="work-showcase">
+                <div class="container work-showcase-grid">
+                    <div class="work-intro">
+                        <h2 class="work-intro-title">University Projects.</h2>
+                        <p>Thesis research, competitions, an internship, and course projects from my Informatics degree at ITS.</p>
+                        <button type="button" class="work-browse" data-rail="rail-university">Slide to explore <i class='bx bx-right-arrow-alt'></i></button>
+                    </div>
+                    <div class="work-rail" id="rail-university" tabindex="0" aria-label="University projects">
+                    <article class="work-card m-card" onclick="showProjectDetail('project8')">
+                        <div class="work-shot"><img src="img/rast/01-dashboard.png" alt=""></div>
+                        <div class="work-card-body">
+                            <h3>RAST – Judging Student Submission Tool</h3>
+                            <p>Essay review support for lecturers, using NLP and Transformer models.</p>
+                            <div class="work-card-foot">
+                                <div class="tech-stack"><span class="tech-tag">React</span><span class="tech-tag">FastAPI</span></div>
+                                <span class="work-arrow" aria-hidden="true"><i class='bx bx-right-arrow-alt'></i></span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="work-card m-card" onclick="showProjectDetail('project7')">
+                        <div class="work-shot"><img src="img/inkluvia/01-landing.png" alt=""></div>
+                        <div class="work-card-body">
+                            <h3>Inkluvia – Accessible Learning Platform</h3>
+                            <p>Learning tools for visually impaired teachers, including AI PDF conversion and Braille output.</p>
+                            <div class="work-card-foot">
+                                <div class="tech-stack"><span class="tech-tag">Laravel</span><span class="tech-tag">Python</span></div>
+                                <span class="work-arrow" aria-hidden="true"><i class='bx bx-right-arrow-alt'></i></span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="work-card m-card" onclick="showProjectDetail('project9')">
+                        <div class="work-shot"><img src="img\logos\ubs_logo_gold.png" alt=""></div>
+                        <div class="work-card-body">
+                            <h3>Secure Verification App</h3>
+                            <p>Transaction approval on mobile, confirmed with face recognition before a request is accepted.</p>
+                            <div class="work-card-foot">
+                                <div class="tech-stack"><span class="tech-tag">Flutter</span><span class="tech-tag">Face Recognition</span></div>
+                                <span class="work-arrow" aria-hidden="true"><i class='bx bx-right-arrow-alt'></i></span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="work-card m-card" onclick="showProjectDetail('project1')">
+                        <div class="work-shot work-shot-plain tone-lilac"><span>NR</span></div>
+                        <div class="work-card-body">
+                            <h3>NoReact – Allergen Detection App</h3>
+                            <p>Scans a meal photo and flags ingredients that may trigger an allergic reaction.</p>
+                            <div class="work-card-foot">
+                                <div class="tech-stack"><span class="tech-tag">Java</span><span class="tech-tag">Roboflow</span></div>
+                                <span class="work-arrow" aria-hidden="true"><i class='bx bx-right-arrow-alt'></i></span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="work-card m-card" onclick="showProjectDetail('project2')">
+                        <div class="work-shot work-shot-plain tone-rose"><span>GC</span></div>
+                        <div class="work-card-body">
+                            <h3>GAYOCRAFT – Visual Novel</h3>
+                            <p>A story-led game about learning to run a Gayo coffee farm in Aceh.</p>
+                            <div class="work-card-foot">
+                                <div class="tech-stack"><span class="tech-tag">Ren'Py</span><span class="tech-tag">Game</span></div>
+                                <span class="work-arrow" aria-hidden="true"><i class='bx bx-right-arrow-alt'></i></span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="work-card m-card" onclick="showProjectDetail('project3')">
+                        <div class="work-shot work-shot-plain tone-lilac"><span>SB</span></div>
+                        <div class="work-card-body">
+                            <h3>Study Buddy</h3>
+                            <p>A study space for messages, shared tasks, and group coursework in one place.</p>
+                            <div class="work-card-foot">
+                                <div class="tech-stack"><span class="tech-tag">Python</span><span class="tech-tag">Figma</span></div>
+                                <span class="work-arrow" aria-hidden="true"><i class='bx bx-right-arrow-alt'></i></span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="work-card work-card--static m-card">
+                        <div class="work-shot work-shot-plain tone-rose"><span>SOS</span></div>
+                        <div class="work-card-body">
+                            <h3>SOS Game</h3>
+                            <p>A small desktop game built with Python and PyGame for a course project.</p>
+                            <div class="work-card-foot">
+                                <div class="tech-stack"><span class="tech-tag">Python</span><span class="tech-tag">PyGame</span></div>
+                                <span class="work-arrow" aria-hidden="true"><i class='bx bx-right-arrow-alt'></i></span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="work-card work-card--static m-card">
+                        <div class="work-shot work-shot-plain tone-lilac"><span>PW</span></div>
+                        <div class="work-card-body">
+                            <h3>Pawfee</h3>
+                            <p>A backend service for a café concept, built with Go, Gin, and Gorm.</p>
+                            <div class="work-card-foot">
+                                <div class="tech-stack"><span class="tech-tag">Go</span><span class="tech-tag">Gin</span></div>
+                                <span class="work-arrow" aria-hidden="true"><i class='bx bx-right-arrow-alt'></i></span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="work-card m-card" onclick="showProjectDetail('project6')">
+                        <div class="work-shot work-shot-plain tone-rose"><span>PT</span></div>
+                        <div class="work-card-body">
+                            <h3>PETET – Petualangan Teman TK</h3>
+                            <p>A 2D game where a kindergartner collects school supplies and dodges obstacles.</p>
+                            <div class="work-card-foot">
+                                <div class="tech-stack"><span class="tech-tag">Java</span><span class="tech-tag">2D Game</span></div>
+                                <span class="work-arrow" aria-hidden="true"><i class='bx bx-right-arrow-alt'></i></span>
+                            </div>
+                        </div>
+                    </article>
+                    </div>
+                </div>
+            </div>
+
+            <div class="work-showcase">
+                <div class="container work-showcase-grid">
+                    <div class="work-intro">
+                        <h2 class="work-intro-title">Client Projects.</h2>
+                        <p>Websites and platforms I designed and built for clinics, hospitals, a cooperative, and a local internet provider.</p>
+                        <button type="button" class="work-browse" data-rail="rail-client">Slide to explore <i class='bx bx-right-arrow-alt'></i></button>
+                    </div>
+                    <div class="work-rail" id="rail-client" tabindex="0" aria-label="Client projects">
+
+                    <article class="work-card m-card" onclick="showProjectDetail('project10')">
+                        <div class="work-shot"><img src="img/sdynet/01-home.png" alt=""></div>
+                        <div class="work-card-body">
+                            <h3>SDY NET</h3>
+                            <p>An ISP landing page for packages, installation offers, and WhatsApp registration.</p>
+                            <div class="work-card-foot">
+                                <div class="tech-stack"><span class="tech-tag">Laravel</span><span class="tech-tag">PHP</span></div>
+                                <span class="work-arrow" aria-hidden="true"><i class='bx bx-right-arrow-alt'></i></span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="work-card m-card" onclick="showProjectDetail('project11')">
+                        <div class="work-shot"><img src="img/farida/01-home.png" alt=""></div>
+                        <div class="work-card-body">
+                            <h3>Klinik Pratama Farida Farma</h3>
+                            <p>A clinic site for services, doctor schedules, promotions, and how to visit.</p>
+                            <div class="work-card-foot">
+                                <div class="tech-stack"><span class="tech-tag">Laravel</span><span class="tech-tag">PHP</span></div>
+                                <span class="work-arrow" aria-hidden="true"><i class='bx bx-right-arrow-alt'></i></span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="work-card m-card" onclick="showProjectDetail('project12')">
+                        <div class="work-shot"><img src="img/sasha/01-home.png" alt=""></div>
+                        <div class="work-card-body">
+                            <h3>Klinik Utama Sasha</h3>
+                            <p>A wellness clinic site for nutrition, aesthetic care, and pharmacy information.</p>
+                            <div class="work-card-foot">
+                                <div class="tech-stack"><span class="tech-tag">Laravel</span><span class="tech-tag">PHP</span></div>
+                                <span class="work-arrow" aria-hidden="true"><i class='bx bx-right-arrow-alt'></i></span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="work-card m-card" onclick="showProjectDetail('project13')">
+                        <div class="work-shot"><img src="img/rumbia/01-home.png" alt=""></div>
+                        <div class="work-card-body">
+                            <h3>RSUD Rumbia</h3>
+                            <p>A hospital site for emergency care, clinic schedules, and bed availability.</p>
+                            <div class="work-card-foot">
+                                <div class="tech-stack"><span class="tech-tag">Laravel</span><span class="tech-tag">PHP</span></div>
+                                <span class="work-arrow" aria-hidden="true"><i class='bx bx-right-arrow-alt'></i></span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="work-card m-card" onclick="showProjectDetail('project14')">
+                        <div class="work-shot"><img src="img/koperasi/01-home.png" alt=""></div>
+                        <div class="work-card-body">
+                            <h3>Koperasi Lanto</h3>
+                            <p>A cooperative platform for savings, loan requests, and SHU estimates.</p>
+                            <div class="work-card-foot">
+                                <div class="tech-stack"><span class="tech-tag">Laravel</span><span class="tech-tag">PHP</span></div>
+                                <span class="work-arrow" aria-hidden="true"><i class='bx bx-right-arrow-alt'></i></span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="work-card m-card" onclick="showProjectDetail('project15')">
+                        <div class="work-shot"><img src="img/rsud-lanto/01-home.png" alt=""></div>
+                        <div class="work-card-body">
+                            <h3>RSUD Lanto Dg Pasewang</h3>
+                            <p>A hospital site for services, doctor schedules, bed capacity, and announcements.</p>
+                            <div class="work-card-foot">
+                                <div class="tech-stack"><span class="tech-tag">Laravel</span><span class="tech-tag">PHP</span></div>
+                                <span class="work-arrow" aria-hidden="true"><i class='bx bx-right-arrow-alt'></i></span>
+                            </div>
+                        </div>
+                    </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Achievements Section -->
+        <section class="page-section achievements-section" id="achievements">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="section-eyebrow">Achievements &amp; Research</p>
+                    <h2 class="section-title">Awards and publications</h2>
+                </div>
+                <div class="achievement-grid">
+                    <article class="achievement m-card">
+                        <span class="achievement-icon"><i class='bx bxs-graduation'></i></span>
+                        <p class="achievement-tag">Academic</p>
+                        <h3>Cum Laude Graduate</h3>
+                        <p>Informatics Engineering, Institut Teknologi Sepuluh Nopember (ITS).</p>
+                    </article>
+                    <article class="achievement achievement-wide m-card">
+                        <span class="achievement-icon"><i class='bx bx-book-open'></i></span>
+                        <p class="achievement-tag">Research · 2024 – 2025</p>
+                        <h3>Research Publication</h3>
+                        <p>&ldquo;NayahStego: A Novel Digital Image Steganography Scheme for High-Capacity and Secure Data Hiding in Spatial Domain&rdquo;, International Journal of Intelligent Engineering Systems (IJIES).</p>
+                    </article>
+                    <article class="achievement m-card">
+                        <span class="achievement-icon"><i class='bx bx-award'></i></span>
+                        <p class="achievement-tag">Funding · 2024</p>
+                        <h3>PKM-GFT 2024</h3>
+                        <p>Funded.</p>
+                    </article>
+                    <article class="achievement m-card">
+                        <span class="achievement-icon"><i class='bx bx-medal'></i></span>
+                        <p class="achievement-tag">Competition · 2024</p>
+                        <h3>Silver Medal, LIGA PKM ITS 2024</h3>
+                        <p>NanoCine AI Nanorobot.</p>
+                    </article>
+                    <article class="achievement m-card">
+                        <span class="achievement-icon"><i class='bx bx-glasses-alt'></i></span>
+                        <p class="achievement-tag">Community service · 2024</p>
+                        <h3>Abmas / KKN Sumenep 2024</h3>
+                        <p>A VR-based learning experience for santri.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section" id="contact">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <p class="section-eyebrow">Contact</p>
+                    <h2 class="section-title">Get in touch</h2>
+                </div>
+                <div class="contact-layout">
+                    <div class="contact-panel reveal">
+                        <p class="contact-copy">I'm open to full-time roles, freelance projects, and collaborations. Send me a message if you'd like to talk about a project or a position.</p>
+                        <div class="contact-info">
+                            <a class="contact-row" href="mailto:andialiyahnurinayah@gmail.com">
+                                <i class="bx bxs-envelope"></i>
+                                <span>andialiyahnurinayah@gmail.com</span>
+                            </a>
+                            <a class="contact-row" href="https://wa.me/+6281341394715">
+                                <i class="bx bxs-phone"></i>
+                                <span>+62 813-4139-4715</span>
+                            </a>
+                            <div class="contact-row static">
+                                <i class="bx bxs-location-plus"></i>
+                                <span>Surabaya, East Java, Indonesia</span>
+                            </div>
+                        </div>
+                        <div class="social-links">
+                            <a href="https://www.facebook.com/profile.php?id=100008836154950&mibextid=ZbWKwL" aria-label="Facebook"><i class='bx bxl-facebook'></i></a>
+                            <a href="https://instagram.com/andialiyaah_?igshid=NGVhN2U2NjQ0Yg==" aria-label="Instagram"><i class='bx bxl-instagram'></i></a>
+                            <a href="https://www.linkedin.com/in/andi-aliyah-nur-inayah-0b2992219/" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+                            <a href="https://github.com/Aliyah-Pattoza" aria-label="GitHub"><i class='bx bxl-github'></i></a>
+                            <a href="https://wa.me/+6281341394715" aria-label="WhatsApp"><i class='bx bxl-whatsapp'></i></a>
+                        </div>
+                    </div>
+                    <div class="contact-form reveal delay-1">
+                        <form id="contact-form">
+                            <div class="mb-3">
+                                <label class="form-label" for="contact-name">Name</label>
+                                <input type="text" class="form-control" id="contact-name" name="name" placeholder="Your name" required>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label" for="contact-email">Email</label>
+                                <input type="email" class="form-control" id="contact-email" name="email" placeholder="you@email.com" required>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label" for="contact-message">Message</label>
+                                <textarea class="form-control" id="contact-message" name="message" rows="5" placeholder="Tell me about your idea..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary-custom w-100 magnetic">Send via email app</button>
+                            <p class="form-note">This opens your email app with the message filled in.</p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="site-footer">
+            <div class="container">
+                <p>Designed &amp; developed with <span class="heart" aria-label="love">&#9825;</span> by Naya.</p>
+                <p class="footer-copy">© <span id="yearNow"></span> Andi Aliyah Nur Inayah Pattoza</p>
+                <button type="button" class="to-top" id="toTop" aria-label="Back to top"><i class='bx bx-up-arrow-alt'></i><span>Back to top</span></button>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Project Detail Page -->
+    <div class="project-detail" id="project1">
+        <div class="container">
+            <a href="#projects" class="back-btn" onclick="hideProjectDetail()">
+                <i class="bx bx-arrow-back"></i>
+                Back to Projects
+            </a>
+            
+            <div class="project-detail-card">
+                <div class="row">
+                    <div class="col-12">
+                        <!-- Project Header -->
+                        <div class="content-section">
+                            <h1 class="section-title">NoReact – Allergen Detection App</h1>
+                            <p class="lead">
+                                NoReact is an Android app that helps users spot allergens in their food. It uses image recognition and an AI assistant. It is built with Android Studio (Java), Roboflow for image classification, Firebase for authentication and data, and the Gemini API for chat.
+                            </p>
+                        </div>
+                        
+                        <!-- Project Metadata -->
+                        <div class="project-meta">
+                            <div class="meta-item">
+                                <span class="meta-label">Year:</span>
+                                <span class="meta-value">2025</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">Role:</span>
+                                <span class="meta-value">Backend Developer</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">Course:</span>
+                                <span class="meta-value">Mobile Programming</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">Repository:</span>
+                                <span class="meta-value">
+                                    <a href="https://github.com/Ikannilaaa/NoReact.git" target="_blank" rel="noopener noreferrer">
+                                        https://github.com/Ikannilaaa/NoReact.git
+                                    </a>
+                                </span>
+                            </div>
+                        </div>
+                        
+                        <!-- Project Description -->
+                        <div class="content-section">
+                            <h3 class="section-subtitle">Project Description</h3>
+                            <p class="text-light">
+                                NoReact is a smart mobile application designed to assist users, especially those with food allergies, in identifying potential allergens in their meals. The application provides comprehensive features to ensure food safety and user convenience.
+                            </p>
+                        </div>
+                        
+                        <!-- Features Section -->
+                        <div class="content-section">
+                            <h4 class="section-subtitle">Key Features</h4>
+                            <ul class="feature-list">
+                                <li>
+                                    <strong>Home Screen:</strong> Users can explore a list of common allergens and browse foods categorized as allergen-free (e.g., egg-free). Each food item is also linked to a recipe for user reference.
+                                </li>
+                                <li>
+                                    <strong>AI Chat:</strong> Integrated with Gemini API, this feature allows users to interact with an AI assistant for allergy-related questions, food suggestions, or recipe customization.
+                                </li>
+                                <li>
+                                    <strong>Food Scanner:</strong> Users can scan food by capturing an image via camera or selecting one from the gallery. The app then predicts the name of the food and lists any potential allergens based on trained models from Roboflow.
+                                </li>
+                                <li>
+                                    <strong>History:</strong> Stores a log of previously scanned foods, including prediction results and allergen detection, allowing users to track their scans over time.
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <div class="project-image">
+                            <div class="noreact-img">
+                                <img src="img/NoReact.jpg" alt="NoReact App Screenshot" class="img-fluid">
+                            </div>
+                        </div>
+                        
+                        <!-- Technology Stack -->
+                        <div class="content-section">
+                            <div class="tech-stack">
+                                <span class="tech-tag">Java</span>
+                                <span class="tech-tag">Android Studio</span>
+                                <span class="tech-tag">Roboflow</span>
+                                <span class="tech-tag">Firebase</span>
+                                <span class="tech-tag">Gemini API</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="project-detail" id="project2">
+        <div class="container">
+            <a href="#projects" class="back-btn" onclick="hideProjectDetail()">
+                <i class="bx bx-arrow-back"></i>
+                Back to Projects
+            </a>
+            
+            <div class="project-detail-card">
+                <div class="row">
+                    <div class="col-12">
+                        <!-- Project Header -->
+                        <div class="content-section">
+                            <h1 class="section-title">GAYOCRAFT - Game Visual Novel</h1>
+                            <p class="lead">
+                                GAYOCRAFT is an educational simulation game built with Ren'Py. Players follow a young farmer in Aceh who is learning to grow Gayo coffee. The game combines a story with farming decisions to teach the whole process.
+                            </p>
+                        </div>
+                        
+                        <!-- Project Metadata -->
+                        <div class="project-meta">
+                            <div class="meta-item">
+                                <span class="meta-label">Year:</span>
+                                <span class="meta-value">2025</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">Role:</span>
+                                <span class="meta-value">Game Developer</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">Course:</span>
+                                <span class="meta-value">Educational and Simulation Games</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">Repository:</span>
+                                <span class="meta-value">
+                                    <a href="https://github.com/Aliyah-Pattoza/FP-GAYOCRAFT.git" target="_blank" rel="noopener noreferrer">
+                                        https://github.com/Aliyah-Pattoza/FP-GAYOCRAFT.git
+                                    </a>
+                                </span>
+                            </div>
+                        </div>
+                        
+                        <!-- Project Description -->
+                        <div class="content-section">
+                            <h3 class="section-subtitle">Project Description</h3>
+                            <p class="text-light">
+                                GAYOCRAFT is a visual novel with simulation elements. The player takes the role of a young Gayo coffee farmer in Aceh and works through each stage: land preparation, seed selection, planting, crop care, harvesting, and post-harvest handling.
+                            </p>
+                        </div>
+                        
+                        <!-- Features Section -->
+                        <div class="content-section">
+                            <h4 class="section-subtitle">Key Features</h4>
+                            <ul class="feature-list">
+                                <li>
+                                    <strong>Educational Simulation:</strong> Detailed instructions and decision-making processes that reflect actual Gayo coffee farming techniques.
+                                </li>
+                                <li>
+                                    <strong>Interactive Storyline:</strong> Players make choices that affect their progress and outcomes, simulating challenges and rewards of real farming.
+                                </li>
+                                <li>
+                                    <strong>Economic System:</strong> After harvesting, players can sell their coffee yields, manage income, and reinvest to expand their farm.
+                                </li>
+                                <li>
+                                    <strong>Achievement-based Ending:</strong> The story culminates with the player becoming the most successful and well-known Gayo coffee plantation owner.
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <div class="project-video">
+                            <div class="video-container">
+                                <iframe src="https://www.youtube.com/embed/0f7n0eUFlY4" 
+                                        title="GAYOCRAFT Gameplay Demo" 
+                                        frameborder="0" 
+                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                                        allowfullscreen>
+                                </iframe>
+                            </div>
+                        </div>
+                        
+                        <!-- Technology Stack -->
+                        <div class="content-section">
+                            <div class="tech-stack">
+                                <span class="tech-tag">RenPy</span>
+                                <span class="tech-tag">Game Development</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="project-detail" id="project3">
+        <div class="container">
+            <a href="#projects" class="back-btn" onclick="hideProjectDetail()">
+                <i class="bx bx-arrow-back"></i>
+                Back to Projects
+            </a>
+            
+            <div class="project-detail-card">
+                <div class="row">
+                    <div class="col-12">
+                        <!-- Project Header -->
+                        <div class="content-section">
+                            <h1 class="section-title">Study Buddy – Academic Messaging Platform</h1>
+                            <p class="lead">
+                                Study Buddy is a mobile app that puts academic chat, task management, and group study in one place. It was built for Indonesian students who want to keep coursework separate from personal messaging apps like WhatsApp.
+                            </p>
+                        </div>
+                        
+                        <!-- Project Metadata -->
+                        <div class="project-meta">
+                            <div class="meta-item">
+                                <span class="meta-label">Year:</span>
+                                <span class="meta-value">2025</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">Role:</span>
+                                <span class="meta-value">UI/UX</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">Course:</span>
+                                <span class="meta-value">Software Design</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">Repository:</span>
+                                <span class="meta-value">
+                                    <a href="https://github.com/vannndar/fp_ppl.git" target="_blank" rel="noopener noreferrer">
+                                        https://github.com/vannndar/fp_ppl.git
+                                    </a>
+                                </span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">Prototype:</span>
+                                <span class="meta-value">
+                                    <a href="https://www.figma.com/proto/rUyxzOqrN0mMe0Woph4T1T/PPL?page-id=0%3A1&node-id=1-136&viewport=-53%2C92%2C0.11&t=0PARrlk3HaXJKE22-1&scaling=scale-down&content-scaling=fixed" target="_blank" rel="noopener noreferrer">
+                                        Prototype-Study-Buddy
+                                    </a>
+                                </span>
+                            </div>
+                        </div>
+                        
+                        <!-- Project Description -->
+                        <div class="content-section">
+                            <h3 class="section-subtitle">Project Description</h3>
+                            <p class="text-light">
+                                Study Buddy is a comprehensive digital solution tailored for students to enhance academic productivity. It reimagines how students communicate, organize, and collaborate in the academic context by offering key features such as:
+                            </p>
+                        </div>
+                        
+                        <!-- Features Section -->
+                        <div class="content-section">
+                            <h4 class="section-subtitle">Key Features</h4>
+                            <ul class="feature-list">
+                                <li>
+                                    <strong>Home Dashboard:</strong> Display the user's daily agenda and class schedule in a concise manner, equipped with automatic reminders for approaching tasks or deadlines, as well as a summary of the academic activities that took place today.
+                                </li>
+                                <li>
+                                    <strong>Group Management:</strong> Supports public and private groups with role-based access control. Groups have topical chat channels (e.g. #general, #tasks, #quiz), material folders for file sharing, and member management features via username, email, or link invitations.
+                                </li>
+                                <li>
+                                    <strong>Scheduling & Notifications:</strong> Users can add assignments, exams, or other activities manually. Smart notifications can be customized, such as H-3 or H-1 before the deadline, and the system is able to detect schedule conflicts between activities.
+                                </li>
+                                <li>
+                                    <strong>Note-Taking System:</strong> Note-taking feature with organized folders per subject or project. Editor supports rich text (bullets, headings, media, checklists, highlights) as well as export notes to PDF and share directly to groups.
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <div class="project-video">
+                            <div class="video-container">
+                                <iframe src="https://www.youtube.com/embed/obEeIGvy8i4" 
+                                        title="Study Buddy Demo Prototype" 
+                                        frameborder="0" 
+                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                                        allowfullscreen>
+                                </iframe>
+                            </div>
+                        </div>
+                        
+                        <!-- Technology Stack -->
+                        <div class="content-section">
+                            <div class="tech-stack">
+                                <span class="tech-tag">Figma</span>
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">UI/UX</span>
+                                <span class="tech-tag">UML</span>
+                                <span class="tech-tag">Use Case Diagram</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="project-detail" id="project10">
+        <div class="container">
+            <a href="#projects" class="back-btn" onclick="hideProjectDetail()">
+                <i class="bx bx-arrow-back"></i>
+                Back to Projects
+            </a>
+            <div class="project-detail-card">
+                <div class="row">
+                    <div class="col-12">
+                        <div class="content-section">
+                            <h1 class="section-title">SDY NET – Internet Service Landing Page</h1>
+                            <p class="lead">
+                                SDY NET is a focused marketing website for an internet service provider. It presents package options, installation promo details, and a fast WhatsApp registration flow for homes and small businesses.
+                            </p>
+                        </div>
+                        <div class="project-meta">
+                            <div class="meta-item">
+                                <span class="meta-label">Type:</span>
+                                <span class="meta-value">Client Website</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">Role:</span>
+                                <span class="meta-value">Web Developer</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">Live Site:</span>
+                                <span class="meta-value">
+                                    <a href="https://sdynet.com/" target="_blank" rel="noopener noreferrer">https://sdynet.com/</a>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="content-section">
+                            <h3 class="section-subtitle">Project Description</h3>
+                            <p class="text-light">
+                                A promotional site that lets customers compare packages and contact the provider quickly. It covers speed options, installation fees, and a three-step signup process.
+                            </p>
+                        </div>
+                        <div class="content-section">
+                            <h4 class="section-subtitle">Key Features</h4>
+                            <ul class="feature-list">
+                                <li><strong>Package Showcase:</strong> Clear pricing cards for different internet plans, from basic browsing to higher-speed packages.</li>
+                                <li><strong>Installation Promo:</strong> Highlights installation and modem rental costs with a pay-after-install message.</li>
+                                <li><strong>WhatsApp CTA:</strong> Directs visitors to admin chat for coverage checks and registration.</li>
+                                <li><strong>FAQ Section:</strong> Answers common questions about signup, payment timing, and plan selection.</li>
+                            </ul>
+                        </div>
+                        <div class="content-section project-docs">
+                            <div class="docs-header">
+                                <div>
+                                    <h3 class="section-subtitle mb-1">Website Documentation</h3>
+                                    <p class="docs-subtitle">Selected screens from the SDY NET website. Click an image to enlarge it.</p>
+                                </div>
+                                <div class="docs-filters" role="tablist" aria-label="Filter SDY NET documentation">
+                                    <button type="button" class="docs-filter active" data-filter="all" role="tab" aria-selected="true">All</button>
+                                    <button type="button" class="docs-filter" data-filter="home" role="tab" aria-selected="false">Home</button>
+                                    <button type="button" class="docs-filter" data-filter="packages" role="tab" aria-selected="false">Packages</button>
+                                    <button type="button" class="docs-filter" data-filter="support" role="tab" aria-selected="false">Support</button>
+                                </div>
+                            </div>
+                            <div class="docs-gallery">
+                                <article class="docs-card docs-card--featured" data-category="home" data-index="0">
+                                    <button type="button" class="docs-card-btn" data-lightbox-index="0" aria-label="Open SDY NET homepage">
+                                        <div class="docs-card-media">
+                                            <img src="img/sdynet/01-home.png" alt="SDY NET homepage" loading="lazy">
+                                            <div class="docs-card-overlay"><span class="docs-zoom"><i class='bx bx-zoom-in'></i> View</span></div>
+                                            <span class="docs-badge">Home</span>
+                                        </div>
+                                        <div class="docs-card-body">
+                                            <h4>Homepage</h4>
+                                            <p>Hero, installation promo, and the main call to register through WhatsApp.</p>
+                                        </div>
+                                    </button>
+                                </article>
+                                <article class="docs-card" data-category="packages" data-index="1">
+                                    <button type="button" class="docs-card-btn" data-lightbox-index="1" aria-label="Open internet packages">
+                                        <div class="docs-card-media">
+                                            <img src="img/sdynet/02-packages.png" alt="SDY NET internet packages" loading="lazy">
+                                            <div class="docs-card-overlay"><span class="docs-zoom"><i class='bx bx-zoom-in'></i> View</span></div>
+                                            <span class="docs-badge">Packages</span>
+                                        </div>
+                                        <div class="docs-card-body">
+                                            <h4>Internet Packages</h4>
+                                            <p>Four plans from Basic Speed to Ultra Max, with a highlighted popular option.</p>
+                                        </div>
+                                    </button>
+                                </article>
+                                <article class="docs-card" data-category="home" data-index="2">
+                                    <button type="button" class="docs-card-btn" data-lightbox-index="2" aria-label="Open SDY NET advantages">
+                                        <div class="docs-card-media">
+                                            <img src="img/sdynet/03-advantages.png" alt="Why choose SDY NET" loading="lazy">
+                                            <div class="docs-card-overlay"><span class="docs-zoom"><i class='bx bx-zoom-in'></i> View</span></div>
+                                            <span class="docs-badge">Home</span>
+                                        </div>
+                                        <div class="docs-card-body">
+                                            <h4>Why SDY NET</h4>
+                                            <p>Reliable connection, pay-after-install, the full package range, and WhatsApp signup.</p>
+                                        </div>
+                                    </button>
+                                </article>
+                                <article class="docs-card" data-category="support" data-index="3">
+                                    <button type="button" class="docs-card-btn" data-lightbox-index="3" aria-label="Open signup steps">
+                                        <div class="docs-card-media">
+                                            <img src="img/sdynet/04-signup.png" alt="Three-step SDY NET registration" loading="lazy">
+                                            <div class="docs-card-overlay"><span class="docs-zoom"><i class='bx bx-zoom-in'></i> View</span></div>
+                                            <span class="docs-badge">Support</span>
+                                        </div>
+                                        <div class="docs-card-body">
+                                            <h4>How to Register</h4>
+                                            <p>Three steps: choose a package, chat on WhatsApp, then schedule installation.</p>
+                                        </div>
+                                    </button>
+                                </article>
+                                <article class="docs-card" data-category="support" data-index="4">
+                                    <button type="button" class="docs-card-btn" data-lightbox-index="4" aria-label="Open FAQ">
+                                        <div class="docs-card-media">
+                                            <img src="img/sdynet/05-faq.png" alt="SDY NET frequently asked questions" loading="lazy">
+                                            <div class="docs-card-overlay"><span class="docs-zoom"><i class='bx bx-zoom-in'></i> View</span></div>
+                                            <span class="docs-badge">Support</span>
+                                        </div>
+                                        <div class="docs-card-body">
+                                            <h4>FAQ</h4>
+                                            <p>Answers about registration, installation payment, tax, and choosing a plan.</p>
+                                        </div>
+                                    </button>
+                                </article>
+                                <article class="docs-card" data-category="support" data-index="5">
+                                    <button type="button" class="docs-card-btn" data-lightbox-index="5" aria-label="Open contact section">
+                                        <div class="docs-card-media">
+                                            <img src="img/sdynet/06-contact.png" alt="SDY NET contact and package list" loading="lazy">
+                                            <div class="docs-card-overlay"><span class="docs-zoom"><i class='bx bx-zoom-in'></i> View</span></div>
+                                            <span class="docs-badge">Support</span>
+                                        </div>
+                                        <div class="docs-card-body">
+                                            <h4>Contact</h4>
+                                            <p>WhatsApp number plus a package list so visitors can start a chat from a plan.</p>
+                                        </div>
+                                    </button>
+                                </article>
+                            </div>
+                        </div>
+                        <div class="content-section">
+                            <div class="tech-stack">
+                                <span class="tech-tag">HTML</span>
+                                <span class="tech-tag">CSS</span>
+                                <span class="tech-tag">JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="project-detail" id="project11">
+        <div class="container">
+            <a href="#projects" class="back-btn" onclick="hideProjectDetail()">
+                <i class="bx bx-arrow-back"></i>
+                Back to Projects
+            </a>
+            <div class="project-detail-card">
+                <div class="row">
+                    <div class="col-12">
+                        <div class="content-section">
+                            <h1 class="section-title">Klinik Pratama Farida Farma</h1>
+                            <p class="lead">
+                                The website of Klinik Pratama Farida Farma in Bangkala, Jeneponto. Patients can find services, doctor schedules, promotions, and contact details in one place.
+                            </p>
+                        </div>
+                        <div class="project-meta">
+                            <div class="meta-item">
+                                <span class="meta-label">Type:</span>
+                                <span class="meta-value">Client Website</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">Role:</span>
+                                <span class="meta-value">Web Developer</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">Live Site:</span>
+                                <span class="meta-value">
+                                    <a href="https://klinkpratamafaridafarma.com/" target="_blank" rel="noopener noreferrer">https://klinkpratamafaridafarma.com/</a>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="content-section">
+                            <h3 class="section-subtitle">Project Description</h3>
+                            <p class="text-light">
+                                The site covers general practice, dental care, and ultrasound, and walks patients through a visit: checking the doctor's schedule, registering, and finding the clinic.
+                            </p>
+                        </div>
+                        <div class="content-section">
+                            <h4 class="section-subtitle">Key Features</h4>
+                            <ul class="feature-list">
+                                <li><strong>Service Catalog:</strong> Lists general clinic, dental treatments, and ultrasound services.</li>
+                                <li><strong>Doctor Schedule:</strong> Shows practice days and hours for each doctor.</li>
+                                <li><strong>Promotions:</strong> Displays active offers such as dental scaling and ultrasound discounts.</li>
+                                <li><strong>Visit Flow &amp; FAQ:</strong> Explains registration steps and answers common patient questions.</li>
+                                <li><strong>Location &amp; Contact:</strong> Provides address, operating hours, phone, and map access.</li>
+                            </ul>
+                        </div>
+                        <div class="content-section project-docs">
+                            <div class="docs-header">
+                                <div>
+                                    <h3 class="section-subtitle mb-1">Website Documentation</h3>
+                                    <p class="docs-subtitle">Selected screens from the Klinik Pratama Farida Farma website. Click an image to enlarge it.</p>
+                                </div>
+                                <div class="docs-filters" role="tablist" aria-label="Filter Farida Farma documentation">
+                                    <button type="button" class="docs-filter active" data-filter="all" role="tab" aria-selected="true">All</button>
+                                    <button type="button" class="docs-filter" data-filter="home" role="tab" aria-selected="false">Home</button>
+                                    <button type="button" class="docs-filter" data-filter="care" role="tab" aria-selected="false">Care</button>
+                                    <button type="button" class="docs-filter" data-filter="visit" role="tab" aria-selected="false">Visit</button>
+                                </div>
+                            </div>
+                            <div class="docs-gallery">
+                                <article class="docs-card docs-card--featured" data-category="home" data-index="0">
+                                    <button type="button" class="docs-card-btn" data-lightbox-index="0" aria-label="Open Farida Farma homepage">
+                                        <div class="docs-card-media">
+                                            <img src="img/farida/01-home.png" alt="Klinik Pratama Farida Farma homepage" loading="lazy">
+                                            <div class="docs-card-overlay"><span class="docs-zoom"><i class='bx bx-zoom-in'></i> View</span></div>
+                                            <span class="docs-badge">Home</span>
+                                        </div>
+                                        <div class="docs-card-body">
+                                            <h4>Homepage</h4>
+                                            <p>Clinic introduction, opening hours, and shortcuts to the doctor schedule and location.</p>
+                                        </div>
+                                    </button>
+                                </article>
+                                <article class="docs-card" data-category="care" data-index="1">
+                                    <button type="button" class="docs-card-btn" data-lightbox-index="1" aria-label="Open ultrasound promotion">
+                                        <div class="docs-card-media">
+                                            <img src="img/farida/02-promo-usg.png" alt="Pregnancy ultrasound promotion" loading="lazy">
+                                            <div class="docs-card-overlay"><span class="docs-zoom"><i class='bx bx-zoom-in'></i> View</span></div>
+                                            <span class="docs-badge">Care</span>
+                                        </div>
+                                        <div class="docs-card-body">
+                                            <h4>USG Promotion</h4>
+                                            <p>Monday and Friday pregnancy ultrasound offer, with the discounted price and clinic contacts.</p>
+                                        </div>
+                                    </button>
+                                </article>
+                                <article class="docs-card" data-category="care" data-index="2">
+                                    <button type="button" class="docs-card-btn" data-lightbox-index="2" aria-label="Open clinic services">
+                                        <div class="docs-card-media">
+                                            <img src="img/farida/03-services.png" alt="Available clinic services" loading="lazy">
+                                            <div class="docs-card-overlay"><span class="docs-zoom"><i class='bx bx-zoom-in'></i> View</span></div>
+                                            <span class="docs-badge">Care</span>
+                                        </div>
+                                        <div class="docs-card-body">
+                                            <h4>Services</h4>
+                                            <p>General clinic, dental clinic, and ultrasound, each with the doctors or support involved.</p>
+                                        </div>
+                                    </button>
+                                </article>
+                                <article class="docs-card" data-category="care" data-index="3">
+                                    <button type="button" class="docs-card-btn" data-lightbox-index="3" aria-label="Open doctor schedule">
+                                        <div class="docs-card-media">
+                                            <img src="img/farida/04-schedule.png" alt="Doctor practice schedule" loading="lazy">
+                                            <div class="docs-card-overlay"><span class="docs-zoom"><i class='bx bx-zoom-in'></i> View</span></div>
+                                            <span class="docs-badge">Care</span>
+                                        </div>
+                                        <div class="docs-card-body">
+                                            <h4>Doctor Schedule</h4>
+                                            <p>Practice days and hours for the general practitioner and both dentists.</p>
+                                        </div>
+                                    </button>
+                                </article>
+                                <article class="docs-card" data-category="home" data-index="4">
+                                    <button type="button" class="docs-card-btn" data-lightbox-index="4" aria-label="Open why Farida Farma">
+                                        <div class="docs-card-media">
+                                            <img src="img/farida/05-why.png" alt="Why patients choose Farida Farma" loading="lazy">
+                                            <div class="docs-card-overlay"><span class="docs-zoom"><i class='bx bx-zoom-in'></i> View</span></div>
+                                            <span class="docs-badge">Home</span>
+                                        </div>
+                                        <div class="docs-card-body">
+                                            <h4>Why Farida Farma</h4>
+                                            <p>Why patients choose the clinic: experienced doctors, friendly care, and a comfortable setting.</p>
+                                        </div>
+                                    </button>
+                                </article>
+                                <article class="docs-card" data-category="visit" data-index="5">
+                                    <button type="button" class="docs-card-btn" data-lightbox-index="5" aria-label="Open patient visit steps">
+                                        <div class="docs-card-media">
+                                            <img src="img/farida/06-visit.png" alt="Patient visit steps" loading="lazy">
+                                            <div class="docs-card-overlay"><span class="docs-zoom"><i class='bx bx-zoom-in'></i> View</span></div>
+                                            <span class="docs-badge">Visit</span>
+                                        </div>
+                                        <div class="docs-card-body">
+                                            <h4>Visit Steps</h4>
+                                            <p>Check the schedule, register on site, then meet the doctor for examination or a prescription.</p>
+                                        </div>
+                                    </button>
+                                </article>
+                                <article class="docs-card" data-category="care" data-index="6">
+                                    <button type="button" class="docs-card-btn" data-lightbox-index="6" aria-label="Open medical team">
+                                        <div class="docs-card-media">
+                                            <img src="img/farida/07-team.png" alt="Farida Farma medical team" loading="lazy">
+                                            <div class="docs-card-overlay"><span class="docs-zoom"><i class='bx bx-zoom-in'></i> View</span></div>
+                                            <span class="docs-badge">Care</span>
+                                        </div>
+                                        <div class="docs-card-body">
+                                            <h4>Medical Team</h4>
+                                            <p>Profiles of the general doctor and the two dentists who see patients at the clinic.</p>
+                                        </div>
+                                    </button>
+                                </article>
+                                <article class="docs-card" data-category="visit" data-index="7">
+                                    <button type="button" class="docs-card-btn" data-lightbox-index="7" aria-label="Open location and contact">
+                                        <div class="docs-card-media">
+                                            <img src="img/farida/08-location.png" alt="Clinic address, hours, and phone" loading="lazy">
+                                            <div class="docs-card-overlay"><span class="docs-zoom"><i class='bx bx-zoom-in'></i> View</span></div>
+                                            <span class="docs-badge">Visit</span>
+                                        </div>
+                                        <div class="docs-card-body">
+                                            <h4>Location &amp; Contact</h4>
+                                            <p>Address in Bangkala, weekday hours, phone number, and a link to the map.</p>
+                                        </div>
+                                    </button>
+                                </article>
+                            </div>
+                        </div>
+                        <div class="content-section">
+                            <div class="tech-stack">
+                                <span class="tech-tag">HTML</span>
+                                <span class="tech-tag">CSS</span>
+                                <span class="tech-tag">JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="project-detail" id="project12">
+        <div class="container">
+            <a href="#projects" class="back-btn" onclick="hideProjectDetail()">
+                <i class="bx bx-arrow-back"></i>
+                Back to Projects
+            </a>
+            <div class="project-detail-card">
+                <div class="row">
+                    <div class="col-12">
+                        <div class="content-section">
+                            <h1 class="section-title">Klinik Utama Sasha</h1>
+                            <p class="lead">
+                                The website of Klinik Utama Sasha, a clinic in Jeneponto offering nutrition, aesthetic care, general consultation, and pharmacy services.
+                            </p>
+                        </div>
+                        <div class="project-meta">
+                            <div class="meta-item">
+                                <span class="meta-label">Type:</span>
+                                <span class="meta-value">Client Website</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">Role:</span>
+                                <span class="meta-value">Web Developer</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">Live Site:</span>
+                                <span class="meta-value">
+                                    <a href="https://klinikutamasasha.com/" target="_blank" rel="noopener noreferrer">https://klinikutamasasha.com/</a>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="content-section">
+                            <h3 class="section-subtitle">Project Description</h3>
+                            <p class="text-light">
+                                The site lists the clinic's seven services and its on-site pharmacy, along with operating hours, team profiles, and the steps of a visit from registration to collecting a prescription.
+                            </p>
+                        </div>
+                        <div class="content-section">
+                            <h4 class="section-subtitle">Key Features</h4>
+                            <ul class="feature-list">
+                                <li><strong>Multi-Service Overview:</strong> Nutrition, general consultation, aesthetic care, vaccination, circumcision, ultrasound, and lab testing.</li>
+                                <li><strong>Pharmacy Section:</strong> Information about Apotek Sasha, including hours and product categories.</li>
+                                <li><strong>Team Profiles:</strong> Highlights clinic leadership and supporting fields.</li>
+                                <li><strong>Visit Guidance:</strong> Explains how patients can come, get examined, and redeem prescriptions on-site.</li>
+                                <li><strong>Vision &amp; Mission:</strong> Describes the clinic's approach to care and its service values.</li>
+                            </ul>
+                        </div>
+                        <div class="content-section project-docs">
+                            <div class="docs-header">
+                                <div>
+                                    <h3 class="section-subtitle mb-1">Website Documentation</h3>
+                                    <p class="docs-subtitle">Selected screens from the Klinik Utama Sasha website. Click an image to enlarge it.</p>
+                                </div>
+                                <div class="docs-filters" role="tablist" aria-label="Filter Klinik Utama Sasha documentation">
+                                    <button type="button" class="docs-filter active" data-filter="all" role="tab" aria-selected="true">All</button><button type="button" class="docs-filter" data-filter="home" role="tab" aria-selected="false">Home</button><button type="button" class="docs-filter" data-filter="info" role="tab" aria-selected="false">Information</button>
+                                </div>
+                            </div>
+                            <div class="docs-gallery">
+                                <article class="docs-card docs-card--featured" data-category="home" data-index="0">
+                                    <button type="button" class="docs-card-btn" data-lightbox-index="0" aria-label="Open homepage">
+                                        <div class="docs-card-media">
+                                            <img src="img/sasha/01-home.png" alt="Klinik Utama Sasha homepage" loading="lazy">
+                                            <div class="docs-card-overlay"><span class="docs-zoom"><i class='bx bx-zoom-in'></i> View</span></div>
+                                            <span class="docs-badge">Home</span>
+                                        </div>
+                                        <div class="docs-card-body">
+                                            <h4>Homepage</h4>
+                                            <p>Clinic introduction, opening hours, and the main entry points for patients.</p>
+                                        </div>
+                                    </button>
+                                </article>
+                                <article class="docs-card" data-category="info" data-index="1">
+                                    <button type="button" class="docs-card-btn" data-lightbox-index="1" aria-label="Open clinic services">
+                                        <div class="docs-card-media">
+                                            <img src="img/sasha/02-services.png" alt="Klinik Utama Sasha services page" loading="lazy">
+                                            <div class="docs-card-overlay"><span class="docs-zoom"><i class='bx bx-zoom-in'></i> View</span></div>
+                                            <span class="docs-badge">Information</span>
+                                        </div>
+                                        <div class="docs-card-body">
+                                            <h4>Clinic services</h4>
+                                            <p>The seven clinical services and the on-site pharmacy.</p>
+                                        </div>
+                                    </button>
+                                </article>
+                                <article class="docs-card" data-category="info" data-index="2">
+                                    <button type="button" class="docs-card-btn" data-lightbox-index="2" aria-label="Open team and leadership">
+                                        <div class="docs-card-media">
+                                            <img src="img/sasha/03-team.png" alt="Klinik Utama Sasha team page" loading="lazy">
+                                            <div class="docs-card-overlay"><span class="docs-zoom"><i class='bx bx-zoom-in'></i> View</span></div>
+                                            <span class="docs-badge">Information</span>
+                                        </div>
+                                        <div class="docs-card-body">
+                                            <h4>Team and leadership</h4>
+                                            <p>Profiles of the clinic leadership and supporting fields.</p>
+                                        </div>
+                                    </button>
+                                </article>
+                                <article class="docs-card" data-category="info" data-index="3">
+                                    <button type="button" class="docs-card-btn" data-lightbox-index="3" aria-label="Open visit and contact">
+                                        <div class="docs-card-media">
+                                            <img src="img/sasha/04-contact.png" alt="Klinik Utama Sasha contact page" loading="lazy">
+                                            <div class="docs-card-overlay"><span class="docs-zoom"><i class='bx bx-zoom-in'></i> View</span></div>
+                                            <span class="docs-badge">Information</span>
+                                        </div>
+                                        <div class="docs-card-body">
+                                            <h4>Visit and contact</h4>
+                                            <p>Address, operating hours, and the patient visit flow.</p>
+                                        </div>
+                                    </button>
+                                </article>
+                            </div>
+                        </div>
+                        <div class="content-section">
+                            <div class="tech-stack">
+                                <span class="tech-tag">Laravel</span>
+                                <span class="tech-tag">PHP</span>
+                                <span class="tech-tag">Tailwind</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="project-detail" id="project13">
+        <div class="container">
+            <a href="#projects" class="back-btn" onclick="hideProjectDetail()">
+                <i class="bx bx-arrow-back"></i>
+                Back to Projects
+            </a>
+            <div class="project-detail-card">
+                <div class="row">
+                    <div class="col-12">
+                        <div class="content-section">
+                            <h1 class="section-title">RSUD Rumbia</h1>
+                            <p class="lead">
+                                The official website of RSUD Rumbia. It gives the public emergency contact information, outpatient schedules, bed availability, and an overview of hospital services.
+                            </p>
+                        </div>
+                        <div class="project-meta">
+                            <div class="meta-item">
+                                <span class="meta-label">Type:</span>
+                                <span class="meta-value">Client Website</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">Role:</span>
+                                <span class="meta-value">Web Developer</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">Live Site:</span>
+                                <span class="meta-value">
+                                    <a href="https://rsudrumbia.com/" target="_blank" rel="noopener noreferrer">https://rsudrumbia.com/</a>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="content-section">
+                            <h3 class="section-subtitle">Project Description</h3>
+                            <p class="text-light">
+                                RSUD Rumbia is a Type D public hospital in Jeneponto. The site focuses on what patients need to know: 24-hour emergency access, polyclinic schedules, inpatient facilities, and contact details. It also shows the hospital's accreditation status and BPJS partnership.
+                            </p>
+                        </div>
+                        <div class="content-section">
+                            <h4 class="section-subtitle">Key Features</h4>
+                            <ul class="feature-list">
+                                <li><strong>Emergency Access:</strong> Clear entry points for 24-hour IGD information and hospital contact channels.</li>
+                                <li><strong>Doctor Schedule:</strong> Displays doctors on duty with clinic hours.</li>
+                                <li><strong>Service Directory:</strong> Covers outpatient clinics, inpatient care, maternity services, laboratory, and pharmacy.</li>
+                                <li><strong>Bed Information:</strong> Publishes room/class capacity for public reference.</li>
+                                <li><strong>News &amp; Updates:</strong> Space for announcements and hospital activities.</li>
+                            </ul>
+                        </div>
+                        <div class="content-section project-docs">
+                            <div class="docs-header">
+                                <div>
+                                    <h3 class="section-subtitle mb-1">Website Documentation</h3>
+                                    <p class="docs-subtitle">Selected screens from the RSUD Rumbia website. Click an image to enlarge it.</p>
+                                </div>
+                                <div class="docs-filters" role="tablist" aria-label="Filter RSUD Rumbia documentation">
+                                    <button type="button" class="docs-filter active" data-filter="all" role="tab" aria-selected="true">All</button><button type="button" class="docs-filter" data-filter="home" role="tab" aria-selected="false">Home</button><button type="button" class="docs-filter" data-filter="info" role="tab" aria-selected="false">Information</button>
+                                </div>
+                            </div>
+                            <div class="docs-gallery">
+                                <article class="docs-card docs-card--featured" data-category="home" data-index="0">
+                                    <button type="button" class="docs-card-btn" data-lightbox-index="0" aria-label="Open homepage">
+                                        <div class="docs-card-media">
+                                            <img src="img/rumbia/01-home.png" alt="RSUD Rumbia homepage" loading="lazy">
+                                            <div class="docs-card-overlay"><span class="docs-zoom"><i class='bx bx-zoom-in'></i> View</span></div>
+                                            <span class="docs-badge">Home</span>
+                                        </div>
+                                        <div class="docs-card-body">
+                                            <h4>Homepage</h4>
+                                            <p>Emergency (IGD) contact, hospital services, and quick links.</p>
+                                        </div>
+                                    </button>
+                                </article>
+                                <article class="docs-card" data-category="info" data-index="1">
+                                    <button type="button" class="docs-card-btn" data-lightbox-index="1" aria-label="Open doctor schedule">
+                                        <div class="docs-card-media">
+                                            <img src="img/rumbia/02-schedule.png" alt="RSUD Rumbia doctor schedule" loading="lazy">
+                                            <div class="docs-card-overlay"><span class="docs-zoom"><i class='bx bx-zoom-in'></i> View</span></div>
+                                            <span class="docs-badge">Information</span>
+                                        </div>
+                                        <div class="docs-card-body">
+                                            <h4>Doctor schedule</h4>
+                                            <p>Doctors on duty and polyclinic hours.</p>
+                                        </div>
+                                    </button>
+                                </article>
+                                <article class="docs-card" data-category="info" data-index="2">
+                                    <button type="button" class="docs-card-btn" data-lightbox-index="2" aria-label="Open inpatient and beds">
+                                        <div class="docs-card-media">
+                                            <img src="img/rumbia/03-inpatient.png" alt="RSUD Rumbia inpatient information" loading="lazy">
+                                            <div class="docs-card-overlay"><span class="docs-zoom"><i class='bx bx-zoom-in'></i> View</span></div>
+                                            <span class="docs-badge">Information</span>
+                                        </div>
+                                        <div class="docs-card-body">
+                                            <h4>Inpatient and beds</h4>
+                                            <p>Room classes and bed capacity for public reference.</p>
+                                        </div>
+                                    </button>
+                                </article>
+                                <article class="docs-card" data-category="info" data-index="3">
+                                    <button type="button" class="docs-card-btn" data-lightbox-index="3" aria-label="Open news and announcements">
+                                        <div class="docs-card-media">
+                                            <img src="img/rumbia/04-news.png" alt="RSUD Rumbia news page" loading="lazy">
+                                            <div class="docs-card-overlay"><span class="docs-zoom"><i class='bx bx-zoom-in'></i> View</span></div>
+                                            <span class="docs-badge">Information</span>
+                                        </div>
+                                        <div class="docs-card-body">
+                                            <h4>News and announcements</h4>
+                                            <p>Hospital announcements and activities.</p>
+                                        </div>
+                                    </button>
+                                </article>
+                            </div>
+                        </div>
+                        <div class="content-section">
+                            <div class="tech-stack">
+                                <span class="tech-tag">Laravel</span>
+                                <span class="tech-tag">PHP</span>
+                                <span class="tech-tag">Tailwind</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="project-detail" id="project14">
+        <div class="container">
+            <a href="#projects" class="back-btn" onclick="hideProjectDetail()">
+                <i class="bx bx-arrow-back"></i>
+                Back to Projects
+            </a>
+            <div class="project-detail-card">
+                <div class="row">
+                    <div class="col-12">
+                        <div class="content-section">
+                            <h1 class="section-title">Koperasi Lanto – Digital Cooperative Platform</h1>
+                            <p class="lead">
+                                A cooperative platform for the staff of RSUD Lanto Dg Pasewang. Members can track their savings, apply for loans online, and see their estimated SHU in one place.
+                            </p>
+                        </div>
+                        <div class="project-meta">
+                            <div class="meta-item">
+                                <span class="meta-label">Type:</span>
+                                <span class="meta-value">Client Platform</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">Role:</span>
+                                <span class="meta-value">Web Developer</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">Live Site:</span>
+                                <span class="meta-value">
+                                    <a href="https://koperasilanto.com/" target="_blank" rel="noopener noreferrer">https://koperasilanto.com/</a>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="content-section">
+                            <h3 class="section-subtitle">Project Description</h3>
+                            <p class="text-light">
+                                Unlike a brochure site, this project is built around member services. Besides describing the cooperative's products, it supports loan simulation, online applications, and SHU tracking for active members.
+                            </p>
+                        </div>
+                        <div class="content-section">
+                            <h4 class="section-subtitle">Key Features</h4>
+                            <ul class="feature-list">
+                                <li><strong>Member Overview:</strong> Shows active members, total savings, and ongoing loans.</li>
+                                <li><strong>Savings Products:</strong> Explains principal and mandatory monthly savings.</li>
+                                <li><strong>Loan Services:</strong> Supports regular, emergency, and multipurpose loans with online simulation.</li>
+                                <li><strong>Online Application:</strong> Lets members submit loan requests and documents digitally.</li>
+                                <li><strong>SHU Tracking:</strong> Lets members see their estimated surplus share based on their transactions.</li>
+                            </ul>
+                        </div>
+                        <div class="content-section project-docs">
+                            <div class="docs-header">
+                                <div>
+                                    <h3 class="section-subtitle mb-1">Website Documentation</h3>
+                                    <p class="docs-subtitle">Selected screens from the Koperasi Lanto website. Click an image to enlarge it.</p>
+                                </div>
+                                <div class="docs-filters" role="tablist" aria-label="Filter Koperasi Lanto documentation">
+                                    <button type="button" class="docs-filter active" data-filter="all" role="tab" aria-selected="true">All</button><button type="button" class="docs-filter" data-filter="home" role="tab" aria-selected="false">Home</button><button type="button" class="docs-filter" data-filter="info" role="tab" aria-selected="false">Information</button>
+                                </div>
+                            </div>
+                            <div class="docs-gallery">
+                                <article class="docs-card docs-card--featured" data-category="home" data-index="0">
+                                    <button type="button" class="docs-card-btn" data-lightbox-index="0" aria-label="Open homepage">
+                                        <div class="docs-card-media">
+                                            <img src="img/koperasi/01-home.png" alt="Koperasi Lanto homepage" loading="lazy">
+                                            <div class="docs-card-overlay"><span class="docs-zoom"><i class='bx bx-zoom-in'></i> View</span></div>
+                                            <span class="docs-badge">Home</span>
+                                        </div>
+                                        <div class="docs-card-body">
+                                            <h4>Homepage</h4>
+                                            <p>Cooperative overview with member, savings, and loan figures.</p>
+                                        </div>
+                                    </button>
+                                </article>
+                                <article class="docs-card" data-category="info" data-index="1">
+                                    <button type="button" class="docs-card-btn" data-lightbox-index="1" aria-label="Open savings products">
+                                        <div class="docs-card-media">
+                                            <img src="img/koperasi/02-savings.png" alt="Koperasi Lanto savings page" loading="lazy">
+                                            <div class="docs-card-overlay"><span class="docs-zoom"><i class='bx bx-zoom-in'></i> View</span></div>
+                                            <span class="docs-badge">Information</span>
+                                        </div>
+                                        <div class="docs-card-body">
+                                            <h4>Savings products</h4>
+                                            <p>Principal and mandatory monthly savings explained.</p>
+                                        </div>
+                                    </button>
+                                </article>
+                                <article class="docs-card" data-category="info" data-index="2">
+                                    <button type="button" class="docs-card-btn" data-lightbox-index="2" aria-label="Open loan simulation">
+                                        <div class="docs-card-media">
+                                            <img src="img/koperasi/03-loans.png" alt="Koperasi Lanto loan simulation" loading="lazy">
+                                            <div class="docs-card-overlay"><span class="docs-zoom"><i class='bx bx-zoom-in'></i> View</span></div>
+                                            <span class="docs-badge">Information</span>
+                                        </div>
+                                        <div class="docs-card-body">
+                                            <h4>Loan simulation</h4>
+                                            <p>Regular, emergency, and multipurpose loans with an online simulator.</p>
+                                        </div>
+                                    </button>
+                                </article>
+                                <article class="docs-card" data-category="info" data-index="3">
+                                    <button type="button" class="docs-card-btn" data-lightbox-index="3" aria-label="Open shu estimate">
+                                        <div class="docs-card-media">
+                                            <img src="img/koperasi/04-shu.png" alt="Koperasi Lanto SHU estimate" loading="lazy">
+                                            <div class="docs-card-overlay"><span class="docs-zoom"><i class='bx bx-zoom-in'></i> View</span></div>
+                                            <span class="docs-badge">Information</span>
+                                        </div>
+                                        <div class="docs-card-body">
+                                            <h4>SHU estimate</h4>
+                                            <p>Estimated surplus distribution based on member transactions.</p>
+                                        </div>
+                                    </button>
+                                </article>
+                            </div>
+                        </div>
+                        <div class="content-section">
+                            <div class="tech-stack">
+                                <span class="tech-tag">Laravel</span>
+                                <span class="tech-tag">PHP</span>
+                                <span class="tech-tag">Tailwind</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="project-detail" id="project15">
+        <div class="container">
+            <a href="#projects" class="back-btn" onclick="hideProjectDetail()">
+                <i class="bx bx-arrow-back"></i>
+                Back to Projects
+            </a>
+            <div class="project-detail-card">
+                <div class="row">
+                    <div class="col-12">
+                        <div class="content-section">
+                            <h1 class="section-title">RSUD Lanto Dg Pasewang</h1>
+                            <p class="lead">
+                                The official website of RSUD Lanto Dg Pasewang, a Type B regional hospital in Jeneponto Regency, South Sulawesi. Patients can check services, doctor schedules, and bed capacity, and follow the hospital's announcements.
+                            </p>
+                        </div>
+                        <div class="project-meta">
+                            <div class="meta-item">
+                                <span class="meta-label">Type:</span>
+                                <span class="meta-value">Client Website</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">Role:</span>
+                                <span class="meta-value">Web Developer</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">Live Site:</span>
+                                <span class="meta-value">
+                                    <a href="https://rsudlantodgpasewang.com/" target="_blank" rel="noopener noreferrer">https://rsudlantodgpasewang.com/</a>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="content-section">
+                            <h3 class="section-subtitle">Project Description</h3>
+                            <p class="text-light">
+                                RSUD Lanto Dg Pasewang holds KARS Utama accreditation and runs a 24-hour emergency unit, inpatient and outpatient care, an operating room, an ICU, and a cardiac catheterization lab. The website covers patient information such as services, doctor schedules, bed capacity, and a visitor guide. It also carries institutional content: the hospital profile, education and training, quality reports, and job openings.
+                            </p>
+                        </div>
+                        <div class="content-section">
+                            <h4 class="section-subtitle">Key Features</h4>
+                            <ul class="feature-list">
+                                <li><strong>Service Pages:</strong> Inpatient, outpatient, emergency, operating room, ICU, and cardiac cath lab, plus medical and non-medical support services.</li>
+                                <li><strong>Doctor Schedule:</strong> Practice days and hours by clinic and specialist.</li>
+                                <li><strong>Bed Capacity:</strong> Capacity by ward, ICU, and room class.</li>
+                                <li><strong>News and Recruitment:</strong> Hospital news, public announcements, and job openings.</li>
+                                <li><strong>Visitor Guide and Feedback:</strong> Service flow, service pledge, complaints and surveys, and health promotion.</li>
+                                <li><strong>Contact and Location:</strong> Address, phone, email, 24-hour emergency information, and an embedded map.</li>
+                            </ul>
+                        </div>
+                        <div class="content-section project-docs">
+                            <div class="docs-header">
+                                <div>
+                                    <h3 class="section-subtitle mb-1">Website Documentation</h3>
+                                    <p class="docs-subtitle">Selected screens from the RSUD Lanto Dg Pasewang website. Click an image to enlarge it.</p>
+                                </div>
+                                <div class="docs-filters" role="tablist" aria-label="Filter RSUD Lanto Dg Pasewang documentation">
+                                    <button type="button" class="docs-filter active" data-filter="all" role="tab" aria-selected="true">All</button><button type="button" class="docs-filter" data-filter="home" role="tab" aria-selected="false">Home</button><button type="button" class="docs-filter" data-filter="info" role="tab" aria-selected="false">Information</button>
+                                </div>
+                            </div>
+                            <div class="docs-gallery">
+                                <article class="docs-card docs-card--featured" data-category="home" data-index="0">
+                                    <button type="button" class="docs-card-btn" data-lightbox-index="0" aria-label="Open homepage">
+                                        <div class="docs-card-media">
+                                            <img src="img/rsud-lanto/01-home.png" alt="RSUD Lanto Dg Pasewang homepage" loading="lazy">
+                                            <div class="docs-card-overlay"><span class="docs-zoom"><i class='bx bx-zoom-in'></i> View</span></div>
+                                            <span class="docs-badge">Home</span>
+                                        </div>
+                                        <div class="docs-card-body">
+                                            <h4>Homepage</h4>
+                                            <p>Accreditation badge and shortcuts to the doctor schedule, emergency unit, visitor guide, and bed capacity.</p>
+                                        </div>
+                                    </button>
+                                </article>
+                                <article class="docs-card" data-category="info" data-index="1">
+                                    <button type="button" class="docs-card-btn" data-lightbox-index="1" aria-label="Open services">
+                                        <div class="docs-card-media">
+                                            <img src="img/rsud-lanto/02-services.png" alt="RSUD Lanto Dg Pasewang services page" loading="lazy">
+                                            <div class="docs-card-overlay"><span class="docs-zoom"><i class='bx bx-zoom-in'></i> View</span></div>
+                                            <span class="docs-badge">Information</span>
+                                        </div>
+                                        <div class="docs-card-body">
+                                            <h4>Services</h4>
+                                            <p>Inpatient, outpatient, emergency, operating room, ICU, and cardiac cath lab.</p>
+                                        </div>
+                                    </button>
+                                </article>
+                                <article class="docs-card" data-category="info" data-index="2">
+                                    <button type="button" class="docs-card-btn" data-lightbox-index="2" aria-label="Open doctor schedule">
+                                        <div class="docs-card-media">
+                                            <img src="img/rsud-lanto/03-schedule.png" alt="RSUD Lanto Dg Pasewang doctor schedule" loading="lazy">
+                                            <div class="docs-card-overlay"><span class="docs-zoom"><i class='bx bx-zoom-in'></i> View</span></div>
+                                            <span class="docs-badge">Information</span>
+                                        </div>
+                                        <div class="docs-card-body">
+                                            <h4>Doctor schedule</h4>
+                                            <p>Practice days and hours by clinic and specialist.</p>
+                                        </div>
+                                    </button>
+                                </article>
+                                <article class="docs-card" data-category="info" data-index="3">
+                                    <button type="button" class="docs-card-btn" data-lightbox-index="3" aria-label="Open bed capacity">
+                                        <div class="docs-card-media">
+                                            <img src="img/rsud-lanto/04-bed-capacity.png" alt="RSUD Lanto Dg Pasewang bed capacity" loading="lazy">
+                                            <div class="docs-card-overlay"><span class="docs-zoom"><i class='bx bx-zoom-in'></i> View</span></div>
+                                            <span class="docs-badge">Information</span>
+                                        </div>
+                                        <div class="docs-card-body">
+                                            <h4>Bed capacity</h4>
+                                            <p>Capacity by ward, ICU, and room class on the inpatient page.</p>
+                                        </div>
+                                    </button>
+                                </article>
+                            </div>
+                        </div>
+                        <div class="content-section">
+                            <div class="tech-stack">
+                                <span class="tech-tag">Laravel</span>
+                                <span class="tech-tag">PHP</span>
+                                <span class="tech-tag">Tailwind</span>
+                                <span class="tech-tag">MySQL</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="project-detail" id="project9">
+        <div class="container">
+            <a href="#projects" class="back-btn" onclick="hideProjectDetail()">
+                <i class="bx bx-arrow-back"></i>
+                Back to Projects
+            </a>
+            
+            <div class="project-detail-card">
+                <div class="row">
+                    <div class="col-12">
+                        <!-- Project Header -->
+                        <div class="content-section">
+                            <h1 class="section-title">Secure Verification App – Mobile Transaction Approval System</h1>
+                            <p class="lead">
+                                Secure Verification App is a mobile application that helps organizations approve transactions more securely. Registered users can sign in, review pending requests, and approve or reject them with face recognition as an extra identity check. Built with Flutter (Dart), the app integrates APIs to fetch transaction requests and process approval or rejection actions.
+                            </p>
+                        </div>
+                        
+                        <!-- Project Metadata -->
+                        <div class="project-meta">
+                            <div class="meta-item">
+                                <span class="meta-label">Year:</span>
+                                <span class="meta-value">2025</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">Role:</span>
+                                <span class="meta-value">Mobile Developer Intern</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">Company:</span>
+                                <span class="meta-value">UBS Gold</span>
+                            </div>
+                        </div>
+                        
+                        <!-- Project Description -->
+                        <div class="content-section">
+                            <h3 class="section-subtitle">Project Description</h3>
+                            <p class="text-light">
+                                The app makes it simpler and safer to review and authorize transaction requests on a phone. Face recognition is used at several points, so users confirm their identity when they sign in and again before approving or rejecting a request.
+                            </p>
+                        </div>
+                        
+                        <!-- Features Section -->
+                        <div class="content-section">
+                            <h4 class="section-subtitle">Key Features</h4>
+                            <ul class="feature-list">
+                                <li>
+                                    <strong>User Authentication:</strong> Registered users log in with their existing accounts, then complete face recognition to confirm their identity.
+                                </li>
+                                <li>
+                                    <strong>Transaction Requests:</strong> Shows pending transaction requests with key details so users can review each one before deciding.
+                                </li>
+                                <li>
+                                    <strong>Transaction Approval &amp; Rejection:</strong> Lets users approve or reject requests directly from the mobile app.
+                                </li>
+                                <li>
+                                    <strong>Face Recognition Verification:</strong> Requires face verification before confirming an approval or rejection, adding another layer of protection for sensitive actions.
+                                </li>
+                                <li>
+                                    <strong>API Integration:</strong> Connects to dummy APIs to retrieve transaction data and process user decisions throughout the approval workflow.
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- App Demo Documentation -->
+                        <div class="content-section">
+                            <h3 class="section-subtitle mb-1">App Demo</h3>
+                            <p class="docs-subtitle mb-3">A short walkthrough of the Secure Verification App flow, including authentication and transaction approval.</p>
+                            <div class="project-video demo-video">
+                                <video controls playsinline preload="metadata" class="video-fluid" poster="">
+                                    <source src="video/Secure-Verification-App.mp4" type="video/mp4">
+                                    Your browser does not support video playback.
+                                </video>
+                            </div>
+                        </div>
+                        
+                        <!-- Technology Stack -->
+                        <div class="content-section">
+                            <div class="tech-stack">
+                                <span class="tech-tag">Flutter</span>
+                                <span class="tech-tag">Dart</span>
+                                <span class="tech-tag">REST API</span>
+                                <span class="tech-tag">Face Recognition</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="project-detail" id="project8">
+        <div class="container">
+            <a href="#projects" class="back-btn" onclick="hideProjectDetail()">
+                <i class="bx bx-arrow-back"></i>
+                Back to Projects
+            </a>
+            
+            <div class="project-detail-card">
+                <div class="row">
+                    <div class="col-12">
+                        <!-- Project Header -->
+                        <div class="content-section">
+                            <h1 class="section-title">RAST – Judging Student Submission Tool</h1>
+                            <p class="lead">
+                                RAST is a web application that helps lecturers review student essay submissions through automated text analysis. It combines NLP and Transformer models to assess answers from several angles — AI-generated content detection, semantic relevance, peer similarity, and writing style. Built with React and FastAPI, the system presents clear analytical insights that support more informed academic review.
+                            </p>
+                        </div>
+                        
+                        <!-- Project Metadata -->
+                        <div class="project-meta">
+                            <div class="meta-item">
+                                <span class="meta-label">Year:</span>
+                                <span class="meta-value">2026</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">Role:</span>
+                                <span class="meta-value">Full-Stack Developer &amp; Machine Learning Engineer</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">Project:</span>
+                                <span class="meta-value">Undergraduate Thesis (Final Year Project)</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">Repository:</span>
+                                <span class="meta-value">
+                                    <a href="https://github.com/Aliyah-Pattoza/Tugas-Akhir.git" target="_blank" rel="noopener noreferrer">
+                                        https://github.com/Aliyah-Pattoza/Tugas-Akhir.git
+                                    </a>
+                                </span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">Demo:</span>
+                                <span class="meta-value">
+                                    <a href="https://drive.google.com/file/d/109xKfObFM2wf_7rzOIYqMB9QN0_eyyts/view?usp=drive_link" target="_blank" rel="noopener noreferrer">
+                                        Video Demo (Google Drive)
+                                    </a>
+                                </span>
+                            </div>
+                        </div>
+                        
+                        <!-- Project Description -->
+                        <div class="content-section">
+                            <h3 class="section-subtitle">Project Description</h3>
+                            <p class="text-light">
+                                RAST helps lecturers do a first pass over essay submissions. It combines several text analysis methods to flag answers that deserve a closer look.
+                            </p>
+                            <p class="text-light">
+                                It does not decide whether academic integrity has been violated. RAST supports the lecturer's judgment by showing indicators that the lecturer can review and interpret.
+                            </p>
+                        </div>
+                        
+                        <!-- Features Section -->
+                        <div class="content-section">
+                            <h4 class="section-subtitle">Key Features</h4>
+                            <ul class="feature-list">
+                                <li>
+                                    <strong>AI-Generated Content Detection:</strong> Uses a fine-tuned DeBERTa model to estimate how likely a response is AI-generated.
+                                </li>
+                                <li>
+                                    <strong>Semantic Relevance Analysis:</strong> Uses Sentence-BERT (all-mpnet-base-v2) to measure how closely a student answer aligns with the expected meaning of the question.
+                                </li>
+                                <li>
+                                    <strong>Peer Answer Similarity Analysis:</strong> Compares submissions across students to surface unusually similar answers that may need follow-up review.
+                                </li>
+                                <li>
+                                    <strong>Stylometric Analysis:</strong> Looks at writing patterns and linguistic traits to provide additional signals during evaluation.
+                                </li>
+                                <li>
+                                    <strong>Evaluation Dashboard:</strong> Shows results in an interactive dashboard so lecturers can inspect scores, open individual answers, and prioritize what to review next.
+                                </li>
+                                <li>
+                                    <strong>Report Generation:</strong> Exports evaluation reports in PDF and Excel for documentation and further assessment.
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Website Documentation Gallery -->
+                        <div class="content-section project-docs">
+                            <div class="docs-header">
+                                <div>
+                                    <h3 class="section-subtitle mb-1">Website Documentation</h3>
+                                    <p class="docs-subtitle">Selected screens from the RAST platform. Click an image to enlarge it.</p>
+                                </div>
+                                <div class="docs-filters" role="tablist" aria-label="Filter RAST documentation">
+                                    <button type="button" class="docs-filter active" data-filter="all" role="tab" aria-selected="true">All</button>
+                                    <button type="button" class="docs-filter" data-filter="auth" role="tab" aria-selected="false">Auth</button>
+                                    <button type="button" class="docs-filter" data-filter="dashboard" role="tab" aria-selected="false">Dashboard</button>
+                                    <button type="button" class="docs-filter" data-filter="assessment" role="tab" aria-selected="false">Assessment</button>
+                                    <button type="button" class="docs-filter" data-filter="analysis" role="tab" aria-selected="false">Analysis</button>
+                                </div>
+                            </div>
+
+                            <div class="docs-gallery">
+                                <article class="docs-card docs-card--featured" data-category="dashboard" data-index="0">
+                                    <button type="button" class="docs-card-btn" data-lightbox-index="0" aria-label="Open RAST Dashboard">
+                                        <div class="docs-card-media">
+                                            <img src="img/rast/01-dashboard.png" alt="RAST Dashboard" loading="lazy">
+                                            <div class="docs-card-overlay">
+                                                <span class="docs-zoom"><i class='bx bx-zoom-in'></i> View</span>
+                                            </div>
+                                            <span class="docs-badge">Dashboard</span>
+                                        </div>
+                                        <div class="docs-card-body">
+                                            <h4>Dashboard</h4>
+                                            <p>Overview of assessments, students, review flags, and the four NLP analysis modules.</p>
+                                        </div>
+                                    </button>
+                                </article>
+
+                                <article class="docs-card" data-category="auth" data-index="1">
+                                    <button type="button" class="docs-card-btn" data-lightbox-index="1" aria-label="Open lecturer registration page">
+                                        <div class="docs-card-media">
+                                            <img src="img/rast/02-register.png" alt="RAST lecturer registration page" loading="lazy">
+                                            <div class="docs-card-overlay">
+                                                <span class="docs-zoom"><i class='bx bx-zoom-in'></i> View</span>
+                                            </div>
+                                            <span class="docs-badge">Auth</span>
+                                        </div>
+                                        <div class="docs-card-body">
+                                            <h4>Lecturer Registration</h4>
+                                            <p>Account registration portal for lecturers to manage assessments and analysis results.</p>
+                                        </div>
+                                    </button>
+                                </article>
+
+                                <article class="docs-card" data-category="assessment" data-index="2">
+                                    <button type="button" class="docs-card-btn" data-lightbox-index="2" aria-label="Open assessment history">
+                                        <div class="docs-card-media">
+                                            <img src="img/rast/03-assessment-list.png" alt="Assessment history and list" loading="lazy">
+                                            <div class="docs-card-overlay">
+                                                <span class="docs-zoom"><i class='bx bx-zoom-in'></i> View</span>
+                                            </div>
+                                            <span class="docs-badge">Assessment</span>
+                                        </div>
+                                        <div class="docs-card-body">
+                                            <h4>Assessment History</h4>
+                                            <p>Browse assessments with status filters, student counts, and review indicators.</p>
+                                        </div>
+                                    </button>
+                                </article>
+
+                                <article class="docs-card" data-category="assessment" data-index="3">
+                                    <button type="button" class="docs-card-btn" data-lightbox-index="3" aria-label="Open assessment detail">
+                                        <div class="docs-card-media">
+                                            <img src="img/rast/04-assessment-detail.png" alt="RAST assessment detail" loading="lazy">
+                                            <div class="docs-card-overlay">
+                                                <span class="docs-zoom"><i class='bx bx-zoom-in'></i> View</span>
+                                            </div>
+                                            <span class="docs-badge">Assessment</span>
+                                        </div>
+                                        <div class="docs-card-body">
+                                            <h4>Assessment Detail</h4>
+                                            <p>Submission summary, average scores, review alerts, and PDF/Excel report downloads.</p>
+                                        </div>
+                                    </button>
+                                </article>
+
+                                <article class="docs-card" data-category="assessment" data-index="4">
+                                    <button type="button" class="docs-card-btn" data-lightbox-index="4" aria-label="Open visual analytics">
+                                        <div class="docs-card-media">
+                                            <img src="img/rast/05-visual-analytics.png" alt="Visual analytics score distribution" loading="lazy">
+                                            <div class="docs-card-overlay">
+                                                <span class="docs-zoom"><i class='bx bx-zoom-in'></i> View</span>
+                                            </div>
+                                            <span class="docs-badge">Assessment</span>
+                                        </div>
+                                        <div class="docs-card-body">
+                                            <h4>Visual Analytics</h4>
+                                            <p>Student score distribution and average profiles across the four analysis modules.</p>
+                                        </div>
+                                    </button>
+                                </article>
+
+                                <article class="docs-card" data-category="analysis" data-index="5">
+                                    <button type="button" class="docs-card-btn" data-lightbox-index="5" aria-label="Open student detail analysis">
+                                        <div class="docs-card-media">
+                                            <img src="img/rast/06-student-detail.png" alt="Student detail analysis" loading="lazy">
+                                            <div class="docs-card-overlay">
+                                                <span class="docs-zoom"><i class='bx bx-zoom-in'></i> View</span>
+                                            </div>
+                                            <span class="docs-badge">Analysis</span>
+                                        </div>
+                                        <div class="docs-card-body">
+                                            <h4>Student Detail</h4>
+                                            <p>Per-question breakdown of authenticity, relevance, originality, and writing style scores.</p>
+                                        </div>
+                                    </button>
+                                </article>
+
+                                <article class="docs-card" data-category="analysis" data-index="6">
+                                    <button type="button" class="docs-card-btn" data-lightbox-index="6" aria-label="Open peer similarity analysis">
+                                        <div class="docs-card-media">
+                                            <img src="img/rast/07-peer-similarity.png" alt="Peer similarity analysis" loading="lazy">
+                                            <div class="docs-card-overlay">
+                                                <span class="docs-zoom"><i class='bx bx-zoom-in'></i> View</span>
+                                            </div>
+                                            <span class="docs-badge">Analysis</span>
+                                        </div>
+                                        <div class="docs-card-body">
+                                            <h4>Peer Similarity</h4>
+                                            <p>Side-by-side answer comparison with semantic, TF-IDF, and Jaccard similarity scores.</p>
+                                        </div>
+                                    </button>
+                                </article>
+
+                                <article class="docs-card" data-category="analysis" data-index="7">
+                                    <button type="button" class="docs-card-btn" data-lightbox-index="7" aria-label="Open analysis module documentation">
+                                        <div class="docs-card-media">
+                                            <img src="img/rast/08-analysis-module.png" alt="Analysis module and scoring explanation" loading="lazy">
+                                            <div class="docs-card-overlay">
+                                                <span class="docs-zoom"><i class='bx bx-zoom-in'></i> View</span>
+                                            </div>
+                                            <span class="docs-badge">Analysis</span>
+                                        </div>
+                                        <div class="docs-card-body">
+                                            <h4>Analysis Modules</h4>
+                                            <p>Explanation of result labels and how the final score is calculated from four modules.</p>
+                                        </div>
+                                    </button>
+                                </article>
+                            </div>
+                        </div>
+
+                        <!-- Technology Stack -->
+                        <div class="content-section">
+                            <div class="tech-stack">
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">React</span>
+                                <span class="tech-tag">FastAPI</span>
+                                <span class="tech-tag">Hugging Face Transformers</span>
+                                <span class="tech-tag">DeBERTa</span>
+                                <span class="tech-tag">Sentence-BERT</span>
+                                <span class="tech-tag">all-mpnet-base-v2</span>
+                                <span class="tech-tag">Scikit-learn</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="project-detail" id="project7">
+        <div class="container">
+            <a href="#projects" class="back-btn" onclick="hideProjectDetail()">
+                <i class="bx bx-arrow-back"></i>
+                Back to Projects
+            </a>
+            
+            <div class="project-detail-card">
+                <div class="row">
+                    <div class="col-12">
+                        <!-- Project Header -->
+                        <div class="content-section">
+                            <h1 class="section-title">Inkluvia – Accessible Learning Platform</h1>
+                            <p class="lead">
+                                Inkluvia is a web platform that helps visually impaired teachers access and manage digital learning materials. It converts PDF documents into accessible formats through AI-powered processing, screen reader support, and Braille device integration. Built with Laravel and AI services from Gemini and OpenAI, it also uses MQTT to deliver content to EduBraille devices.
+                            </p>
+                        </div>
+                        
+                        <!-- Project Metadata -->
+                        <div class="project-meta">
+                            <div class="meta-item">
+                                <span class="meta-label">Year:</span>
+                                <span class="meta-value">2025</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">Role:</span>
+                                <span class="meta-value">Backend Developer</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">Project:</span>
+                                <span class="meta-value">GEMASTIK – Tomodotchi Team</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">Repository:</span>
+                                <span class="meta-value">
+                                    <a href="https://github.com/Aliyah-Pattoza/Inkluvia.git" target="_blank" rel="noopener noreferrer">
+                                        https://github.com/Aliyah-Pattoza/Inkluvia.git
+                                    </a>
+                                </span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">Demo:</span>
+                                <span class="meta-value">
+                                    <a href="https://youtu.be/FD9i2g_hJU8?si=10D_LnsmbN2uQgz6" target="_blank" rel="noopener noreferrer">
+                                        YouTube Demo
+                                    </a>
+                                </span>
+                            </div>
+                        </div>
+                        
+                        <!-- Project Description -->
+                        <div class="content-section">
+                            <h3 class="section-subtitle">Project Description</h3>
+                            <p class="text-light">
+                                Inkluvia lets visually impaired teachers prepare teaching materials on their own. It converts ordinary digital files into formats that work with screen readers and Braille devices, using document processing and AI.
+                            </p>
+                        </div>
+                        
+                        <!-- Features Section -->
+                        <div class="content-section">
+                            <h4 class="section-subtitle">Key Features</h4>
+                            <ul class="feature-list">
+                                <li>
+                                    <strong>PDF Document Processing:</strong> Teachers can upload PDF materials, which are processed with PyMuPDF to extract content for further conversion.
+                                </li>
+                                <li>
+                                    <strong>AI-Powered Content Processing:</strong> Gemini analyzes the extracted content, while OpenAI helps refine the output into a clearer, more accessible structure.
+                                </li>
+                                <li>
+                                    <strong>Screen Reader Compatibility:</strong> Converts mathematical and special symbols into representations that are easier to understand through assistive reading tools.
+                                </li>
+                                <li>
+                                    <strong>Braille Integration:</strong> Uses MQTT to send processed materials to EduBraille devices for refreshable Braille access.
+                                </li>
+                                <li>
+                                    <strong>Accessible User Interface:</strong> Designed for both visually impaired and sighted teachers, with keyboard navigation and screen reader support in mind.
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Website Documentation Gallery -->
+                        <div class="content-section project-docs">
+                            <div class="docs-header">
+                                <div>
+                                    <h3 class="section-subtitle mb-1">Website Documentation</h3>
+                                    <p class="docs-subtitle">Selected screens from the Inkluvia platform. Click an image to enlarge it.</p>
+                                </div>
+                                <div class="docs-filters" role="tablist" aria-label="Filter Inkluvia documentation">
+                                    <button type="button" class="docs-filter active" data-filter="all" role="tab" aria-selected="true">All</button>
+                                    <button type="button" class="docs-filter" data-filter="landing" role="tab" aria-selected="false">Landing</button>
+                                    <button type="button" class="docs-filter" data-filter="admin" role="tab" aria-selected="false">Admin</button>
+                                    <button type="button" class="docs-filter" data-filter="user" role="tab" aria-selected="false">User</button>
+                                </div>
+                            </div>
+
+                            <div class="docs-gallery">
+                                <article class="docs-card docs-card--featured" data-category="landing" data-index="0">
+                                    <button type="button" class="docs-card-btn" data-lightbox-index="0" aria-label="Open landing page">
+                                        <div class="docs-card-media">
+                                            <img src="img/inkluvia/01-landing.png" alt="Inkluvia landing page" loading="lazy">
+                                            <div class="docs-card-overlay">
+                                                <span class="docs-zoom"><i class='bx bx-zoom-in'></i> View</span>
+                                            </div>
+                                            <span class="docs-badge">Landing</span>
+                                        </div>
+                                        <div class="docs-card-body">
+                                            <h4>Landing Page</h4>
+                                            <p>Homepage for an inclusive education platform built around web access and digital Braille.</p>
+                                        </div>
+                                    </button>
+                                </article>
+
+                                <article class="docs-card" data-category="admin" data-index="1">
+                                    <button type="button" class="docs-card-btn" data-lightbox-index="1" aria-label="Open admin dashboard">
+                                        <div class="docs-card-media">
+                                            <img src="img/inkluvia/02-admin-dashboard.png" alt="Inkluvia admin dashboard" loading="lazy">
+                                            <div class="docs-card-overlay">
+                                                <span class="docs-zoom"><i class='bx bx-zoom-in'></i> View</span>
+                                            </div>
+                                            <span class="docs-badge">Admin</span>
+                                        </div>
+                                        <div class="docs-card-body">
+                                            <h4>Admin Dashboard</h4>
+                                            <p>Summary of users, institutions, devices, and learning materials across the platform.</p>
+                                        </div>
+                                    </button>
+                                </article>
+
+                                <article class="docs-card" data-category="admin" data-index="2">
+                                    <button type="button" class="docs-card-btn" data-lightbox-index="2" aria-label="Open device management">
+                                        <div class="docs-card-media">
+                                            <img src="img/inkluvia/03-device-management.png" alt="EduBraille device management" loading="lazy">
+                                            <div class="docs-card-overlay">
+                                                <span class="docs-zoom"><i class='bx bx-zoom-in'></i> View</span>
+                                            </div>
+                                            <span class="docs-badge">Admin</span>
+                                        </div>
+                                        <div class="docs-card-body">
+                                            <h4>Device Management</h4>
+                                            <p>Manage EduBraille devices, MQTT connection status, and institution assignments.</p>
+                                        </div>
+                                    </button>
+                                </article>
+
+                                <article class="docs-card" data-category="admin" data-index="3">
+                                    <button type="button" class="docs-card-btn" data-lightbox-index="3" aria-label="Open Braille preview">
+                                        <div class="docs-card-media">
+                                            <img src="img/inkluvia/07-braille-preview.png" alt="Braille JSON preview" loading="lazy">
+                                            <div class="docs-card-overlay">
+                                                <span class="docs-zoom"><i class='bx bx-zoom-in'></i> View</span>
+                                            </div>
+                                            <span class="docs-badge">Admin</span>
+                                        </div>
+                                        <div class="docs-card-body">
+                                            <h4>Braille Preview</h4>
+                                            <p>Converted learning materials in Braille JSON, ready to send to connected devices.</p>
+                                        </div>
+                                    </button>
+                                </article>
+
+                                <article class="docs-card" data-category="user" data-index="4">
+                                    <button type="button" class="docs-card-btn" data-lightbox-index="4" aria-label="Open learning session schedule">
+                                        <div class="docs-card-media">
+                                            <img src="img/inkluvia/04-schedule.png" alt="Learning session schedule" loading="lazy">
+                                            <div class="docs-card-overlay">
+                                                <span class="docs-zoom"><i class='bx bx-zoom-in'></i> View</span>
+                                            </div>
+                                            <span class="docs-badge">User</span>
+                                        </div>
+                                        <div class="docs-card-body">
+                                            <h4>Learning Schedule</h4>
+                                            <p>Manage learning sessions with date and status filters for day-to-day teaching plans.</p>
+                                        </div>
+                                    </button>
+                                </article>
+
+                                <article class="docs-card" data-category="user" data-index="5">
+                                    <button type="button" class="docs-card-btn" data-lightbox-index="5" aria-label="Open create schedule form">
+                                        <div class="docs-card-media">
+                                            <img src="img/inkluvia/05-create-schedule.png" alt="Create new schedule form" loading="lazy">
+                                            <div class="docs-card-overlay">
+                                                <span class="docs-zoom"><i class='bx bx-zoom-in'></i> View</span>
+                                            </div>
+                                            <span class="docs-badge">User</span>
+                                        </div>
+                                        <div class="docs-card-body">
+                                            <h4>Create Schedule</h4>
+                                            <p>Multi-step form for setting date, time, learning materials, and recurrence.</p>
+                                        </div>
+                                    </button>
+                                </article>
+
+                                <article class="docs-card" data-category="user" data-index="6">
+                                    <button type="button" class="docs-card-btn" data-lightbox-index="6" aria-label="Open Braille material library">
+                                        <div class="docs-card-media">
+                                            <img src="img/inkluvia/06-library.png" alt="Braille material library" loading="lazy">
+                                            <div class="docs-card-overlay">
+                                                <span class="docs-zoom"><i class='bx bx-zoom-in'></i> View</span>
+                                            </div>
+                                            <span class="docs-badge">User</span>
+                                        </div>
+                                        <div class="docs-card-body">
+                                            <h4>Material Library</h4>
+                                            <p>Browse Braille learning materials with search and category filters.</p>
+                                        </div>
+                                    </button>
+                                </article>
+                            </div>
+                        </div>
+                        
+                        <!-- Technology Stack -->
+                        <div class="content-section">
+                            <div class="tech-stack">
+                                <span class="tech-tag">Laravel</span>
+                                <span class="tech-tag">PHP</span>
+                                <span class="tech-tag">MySQL</span>
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">PyMuPDF</span>
+                                <span class="tech-tag">Gemini API</span>
+                                <span class="tech-tag">OpenAI API</span>
+                                <span class="tech-tag">MQTT</span>
+                                <span class="tech-tag">EMQX</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="project-detail" id="project6">
+        <div class="container">
+            <a href="#projects" class="back-btn" onclick="hideProjectDetail()">
+                <i class="bx bx-arrow-back"></i>
+                Back to Projects
+            </a>
+            
+            <div class="project-detail-card">
+                <div class="row">
+                    <div class="col-12">
+                        <!-- Project Header -->
+                        <div class="content-section">
+                            <h1 class="section-title">PETET – Petualangan Teman TK</h1>
+                            <p class="lead">
+                                PETET is a Java-based 2D educational game that invites the player, a kindergartner, on an adventure to collect school supplies while avoiding obstacles to reach the school with the best score.
+                            </p>
+                        </div>
+                        
+                        <!-- Project Metadata -->
+                        <div class="project-meta">
+                            <div class="meta-item">
+                                <span class="meta-label">Year:</span>
+                                <span class="meta-value">2023</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">Role:</span>
+                                <span class="meta-value">Game Developer</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">Course:</span>
+                                <span class="meta-value">Object-Oriented Programming</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">Repository:</span>
+                                <span class="meta-value">
+                                    <a href="https://github.com/Aliyah-Pattoza/PBO-FP.git" target="_blank" rel="noopener noreferrer">
+                                        https://github.com/Aliyah-Pattoza/PBO-FP.git
+                                    </a>
+                                </span>
+                            </div>
+                        </div>
+                        
+                        <!-- Project Description -->
+                        <div class="content-section">
+                            <h3 class="section-subtitle">Project Description</h3>
+                            <p class="text-light">
+                                PETET is a 2D educational game written in Java for an Object-Oriented Programming course. The player is a kindergartner walking to school on a grid map, collecting school supplies for points while avoiding mud and puddles, which cost points. Reaching the school ends the game and shows the final score. The code applies inheritance, encapsulation, and polymorphism to items, obstacles, the player, and scoring.
+                            </p>
+                        </div>
+                        
+                        <div class="project-video">
+                            <video controls class="video-fluid">
+                                <source src="video/PETET.mp4" type="video/mp4">
+                                Your browser does not support video playback.
+                            </video>
+                        </div>
+
+                        
+                        <!-- Technology Stack -->
+                        <div class="content-section">
+                            <div class="tech-stack">
+                                <span class="tech-tag">Java</span>
+                                <span class="tech-tag">2D Game</span>
+                                <span class="tech-tag">OOP</span>
+                                <span class="tech-tag">Game Development</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Documentation lightbox (used by every "Website Documentation" gallery) -->
+    <div class="docs-lightbox" id="docsLightbox" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-label="Documentation preview">
+        <div class="docs-lightbox-backdrop" data-lightbox-close></div>
+        <div class="docs-lightbox-dialog" data-lenis-prevent>
+            <div class="docs-lightbox-bar">
+                <div class="docs-lightbox-title">
+                    <strong id="docsLightboxTitle"></strong>
+                    <span id="docsLightboxDesc"></span>
+                </div>
+                <div class="docs-lightbox-tools">
+                    <span class="docs-lightbox-counter" id="docsLightboxCounter" aria-live="polite"></span>
+                    <button type="button" class="docs-tool" id="docsLightboxZoom" aria-label="Zoom to full size" aria-pressed="false"><i class='bx bx-expand-alt'></i></button>
+                    <button type="button" class="docs-tool" data-lightbox-close aria-label="Close preview"><i class='bx bx-x'></i></button>
+                </div>
+            </div>
+            <div class="docs-lightbox-stage">
+                <button type="button" class="docs-lightbox-nav docs-lightbox-prev" id="docsLightboxPrev" aria-label="Previous image"><i class='bx bx-chevron-left'></i></button>
+                <div class="docs-lightbox-viewport" id="docsLightboxViewport">
+                    <img src="" alt="" id="docsLightboxImage" draggable="false">
+                </div>
+                <button type="button" class="docs-lightbox-nav docs-lightbox-next" id="docsLightboxNext" aria-label="Next image"><i class='bx bx-chevron-right'></i></button>
+            </div>
+            <div class="docs-lightbox-thumbs" id="docsLightboxThumbs" role="tablist" aria-label="Screens"></div>
+            <p class="docs-lightbox-hint">Click the image to zoom, drag to move around, use the arrow keys to browse.</p>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+    <script src="main.js"></script>
+    <script src="docs-gallery.js"></script>
+    <script type="module" src="site-motion.js"></script>
+</body>
+</html>
