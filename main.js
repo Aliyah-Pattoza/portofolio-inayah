@@ -7,19 +7,34 @@ const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').match
 const finePointer = window.matchMedia('(pointer: fine)').matches;
 
 document.addEventListener('DOMContentLoaded', () => {
-    initTyped();
-    initSmoothAnchors();
-    initActiveNav();
-    initNavbarState();
-    initScrollProgress();
-    initReveal();
-    initWorkRails();
-    initCustomCursor();
-    initPortraitSpark();
-    initContactForm();
-    initBackToTop();
-    document.getElementById('yearNow').textContent = new Date().getFullYear();
+    // Each init runs on its own, so an error in one cannot stop the others.
+    // (A skipped initReveal would leave every .reveal block invisible.)
+    [
+        initTyped,
+        initSmoothAnchors,
+        initActiveNav,
+        initNavbarState,
+        initScrollProgress,
+        initReveal,
+        initWorkRails,
+        initCustomCursor,
+        initPortraitSpark,
+        initContactForm,
+        initBackToTop,
+        initFooterYear
+    ].forEach((init) => {
+        try {
+            init();
+        } catch (error) {
+            console.error(`[main] ${init.name} failed`, error);
+        }
+    });
 });
+
+function initFooterYear() {
+    const year = document.getElementById('yearNow');
+    if (year) year.textContent = new Date().getFullYear();
+}
 
 /* ---------- Hero typing line ---------- */
 function initTyped() {

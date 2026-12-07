@@ -1036,85 +1036,6 @@ body.cursor-hover .cursor-ring {
     display: none;
 }
 
-.project-card {
-    background: var(--bg-card);
-    border: 1px solid rgba(255, 255, 255, 0.08);
-    border-radius: var(--radius);
-    padding: 1.5rem;
-    height: 100%;
-    display: flex;
-    flex-direction: column;
-    transition: transform 0.35s ease, border-color 0.35s ease, background 0.35s ease;
-    position: relative;
-    overflow: hidden;
-    backdrop-filter: blur(10px);
-    transform-style: preserve-3d;
-}
-
-.project-card::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background: radial-gradient(600px circle at var(--mouse-x, 50%) var(--mouse-y, 50%), rgba(169, 155, 216, 0.12), transparent 40%);
-    opacity: 0;
-    transition: opacity 0.3s ease;
-    pointer-events: none;
-}
-
-.project-card:hover {
-    border-color: rgba(239, 161, 194, 0.4);
-    transform: translateY(-4px);
-}
-
-body.motion-ready .project-card:hover {
-    transform: none;
-}
-
-.project-card:hover::before {
-    opacity: 1;
-}
-
-.project-card-top {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    margin-bottom: 1rem;
-}
-
-.project-index {
-    font-family: var(--font-display);
-    color: rgba(255, 255, 255, 0.2);
-    font-size: 1.1rem;
-    font-weight: 700;
-}
-
-.semester-badge {
-    background: rgba(239, 161, 194, 0.12);
-    color: var(--pink);
-    border: 1px solid rgba(239, 161, 194, 0.28);
-    padding: 0.3rem 0.7rem;
-    border-radius: 999px;
-    font-size: 0.72rem;
-    font-weight: 700;
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
-}
-
-.project-title {
-    font-family: var(--font-display);
-    font-size: 1.2rem;
-    line-height: 1.35;
-    margin-bottom: 0.75rem;
-    color: var(--text);
-    overflow: visible;
-}
-
-.project-card .text-light {
-    color: var(--text-muted) !important;
-    font-size: 0.94rem;
-    flex: 1;
-}
-
 .tech-stack {
     display: flex;
     flex-wrap: wrap;
@@ -1235,9 +1156,16 @@ body.motion-ready .project-card:hover {
     transition: none;
 }
 
-/* Cards animated by Motion (site-motion.js). Hidden only once Motion has loaded. */
-body.motion-ready .m-card {
+/* Cards animated by Motion (site-motion.js).
+   Hidden only while site-motion.js has marked them data-motion="pending".
+   If the script or Motion fails, nothing is marked and the cards stay visible.
+   Which elements get marked is decided in site-motion.js (CARD_SELECTOR). */
+.m-card[data-motion="pending"] {
     opacity: 0;
+}
+
+/* Once Motion drives the hover lift, drop the CSS transform transitions. */
+body.motion-ready .m-card {
     transition: border-color 0.35s ease, background 0.35s ease;
 }
 
